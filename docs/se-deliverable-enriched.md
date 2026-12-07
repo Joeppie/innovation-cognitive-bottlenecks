@@ -27,39 +27,6 @@ techniques reproduce that effect in software engineering, how easy each is to
 adopt, and which combinations approximate the scope the original solutions
 promised.
 
-### The questions
-
-The question this document answers, as asked:
-
-> Okay, now, using this document as input; the problem software engineers have is
-> that they are just "checking" and unable to properly take into account reviews,
-> code changes, and architecture drift may occur and bugs/issues left undiscovered
-> and not understood. This is the same kind of cognitive drift, but probably worse.
->
-> Look at the various solutions and create stubs or extrapolations on what should
-> be done? Start a sub-agent and collect different ideas people have (e.g. BDD),
-> mutation tests, and other things; make a list of potential candidates.
->
-> Then start a subagent, with both documents as input and write, for each
-> individual element:
->
-> 1: What can be done to come to a more manageable and "higher level"
-> understanding for software engineers to keep them in control and able to catch
-> up with the software changes made by AI systems?
->
-> 2: How to continue steering this process?
->
-> 3: what things to monitor and address if they change?
->
-> Then, finally, start another sub-agent and see what combination of techniques
-> can approximate/achieve the same kind of solutions that the original scope of 5
-> issues promised.
-
-Later requests shaped the presentation: sources and background per technique,
-illustrations at meaningful anchors, an article-quality HTML and PDF, a
-navigable layout, an overview table of characteristics, named actively-used
-frameworks per technique, and linked glossary entries.
-
 ### The approach
 
 - **Five historical cases:** a first single-agent run was discarded because the
