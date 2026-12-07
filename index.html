@@ -364,6 +364,7 @@ section.</p>
 <th>What it is</th>
 <th>Ease</th>
 <th>Effect</th>
+<th>Used by (examples)</th>
 </tr>
 </thead>
 <tbody>
@@ -372,96 +373,112 @@ section.</p>
 <td>Acceptance criteria as executable GIVEN-WHEN-THEN scenarios, with requirement IDs tying scenarios, tests and commits together.</td>
 <td>Medium</td>
 <td>Blocks behavior changes no human reviewed as scenarios; untraced requirements and spec-vs-code drift fail at merge.</td>
+<td><a href="https://tech.cabify.com/blog/engineering/acceptance-testing-go-services-using-aceptadora">Cabify</a> · <a href="https://endjin.com/blog/2022/09/gherkin-executable-specifications-bdd-data-and-analytics">Endjin</a></td>
 </tr>
 <tr>
 <td><a href="#2-spec-driven-development-workflow-spec-kit-kiro-tessl">2 · Spec-driven workflow</a></td>
 <td>A structured spec (requirements, design, tasks) plus constitution, written before code and kept as the source of truth.</td>
 <td>Medium</td>
 <td>Catches agents building the wrong thing or drifting from agreed intent; intent stays reviewable at human scale.</td>
+<td><a href="https://kiro.dev/docs/">AWS · Kiro</a> · <a href="https://github.com/github/spec-kit">GitHub · spec-kit</a></td>
 </tr>
 <tr>
 <td><a href="#3-architecture-decision-records-plus-a-repo-local-knowledge-base">3 · ADRs + knowledge base</a></td>
 <td>A decision record per architectural choice plus a repo-local docs/ knowledge base; AGENTS.md as table of contents.</td>
 <td>High</td>
 <td>Decisions and debt become an inventory agents and new hires can read; silent re-litigation stops.</td>
+<td><a href="https://openai.com/index/harness-engineering/">OpenAI · harness post</a></td>
 </tr>
 <tr>
 <td><a href="#4-architecture-conformance-tooling-and-static-analysis">4 · Conformance tooling</a></td>
 <td>Architecture tests, linters and SAST on every PR; violations are build failures, not review comments.</td>
 <td>Medium</td>
 <td>Layering and boundary violations are caught at commit time instead of months later.</td>
+<td><a href="https://caddi.tech/2025/04/16/093000">CADDi</a> · <a href="https://waltz.finos.org/blog/waltz/dev/2019/01/20/arch-unit.html">FINOS Waltz</a></td>
 </tr>
 <tr>
 <td><a href="#5-mutation-testing-as-an-admission-gate-for-ai-written-tests">5 · Mutation gate</a></td>
 <td>Inject faults into code; a mutation-score threshold on changed code gates the merge; survivors become fix seeds.</td>
 <td>Medium</td>
 <td>Blocks tests that pass but prove nothing; "tests pass" becomes a checkable number.</td>
+<td><a href="https://www.atlassian.com/blog/atlassian-engineering/rovo-dev-cli-and-mutation-testing-to-write-better-tests">Atlassian</a> · <a href="https://blog.sentry.io/mutation-testing-js-sdks">Sentry</a></td>
 </tr>
 <tr>
 <td><a href="#6-property-based-testing-at-boundaries">6 · Property-based testing</a></td>
 <td>Invariants stated once; the framework generates hundreds of random inputs and shrinks any counterexample.</td>
 <td>Medium</td>
 <td>Edge-case defects in parsers, serializers and state machines fail loudly at the boundary.</td>
+<td><a href="https://red.anthropic.com/2026/property-based-testing">Anthropic</a> · <a href="https://www.hetzner.com/blog/cloud-api-backend-rewrite-and-property-based-testing/">Hetzner</a> · <a href="https://rowzero.com/blog/property-based-testing">Row Zero</a></td>
 </tr>
 <tr>
 <td><a href="#7-consumer-driven-contract-testing">7 · Contract testing</a></td>
 <td>Consumers declare the interactions they expect; the provider pipeline replays those contracts.</td>
 <td>Medium</td>
 <td>An agent "improving" one side of an API cannot silently break a consumer in another PR.</td>
+<td><a href="https://innovation.ebayinc.com/tech/engineering/api-evolution-with-confidence-a-case-study-of-contract-testing-adoption-at-ebay">eBay</a> · <a href="https://technology.blog.gov.uk/2019/01/29/lessons-learnt-using-contract-testing-in-gov-uk-pay">GOV.UK Pay</a></td>
 </tr>
 <tr>
 <td><a href="#8-ai-assisted-code-review-with-agent-to-agent-loops">8 · AI review + agent loops</a></td>
 <td>An AI reviewer first-passes every PR with a semantic summary; authoring agents iterate; humans see escalations.</td>
 <td>High</td>
 <td>Thousand-line diffs shrink to what human attention holds; the reviewer's own error rate is tracked.</td>
+<td><a href="https://blog.cloudflare.com/ai-code-review/">Cloudflare</a> · <a href="https://www.coderabbit.ai/case-studies/how-coderabbit-is-helping-swiggy-ship-faster">Swiggy (case study)</a> · <a href="https://www.coderabbit.ai/case-studies/trivago-raises-the-floor-for-code-review-with-coderabbit">trivago (case study)</a></td>
 </tr>
 <tr>
 <td><a href="#9-risk-based-pr-triage-and-human-attention-routing">9 · Risk-based triage</a></td>
 <td>PRs scored by risk and business impact; attention routed by score; auto-merge only in the low-risk lane.</td>
 <td>Medium</td>
 <td>The queue is ordered by where failure would be worst; misroutes become a visible rate.</td>
+<td><a href="https://blog.traderspost.io/article/risk-proportional-review-for-ai-agents">TradersPost</a></td>
 </tr>
 <tr>
 <td><a href="#10-provenance-and-lineage-tracking-of-ai-generated-changes">10 · Provenance tracking</a></td>
 <td>Commit trailers (author kind, tool, model) plus SLSA/in-toto attestations and an AI bill of materials.</td>
 <td>Medium</td>
 <td>AI authorship becomes auditable; policy tiers and incident-to-model joins become possible.</td>
+<td><a href="https://developers.redhat.com/articles/2025/05/15/how-we-use-software-provenance-red-hat">Red Hat</a> · <a href="https://www.datadoghq.com/blog/engineering/software-supply-chain-policy-enforcement/">Datadog</a> · <a href="https://www.adacore.com/blog/adacore-software-supply-chain-security-evolution">AdaCore</a></td>
 </tr>
 <tr>
 <td><a href="#11-goldenrepresentative-test-suites-and-agentic-regression-journeys">11 · Golden journeys</a></td>
 <td>Curated representative user journeys run on every path-touching change, with recordings and logs as evidence.</td>
 <td>Medium</td>
 <td>User-visible regressions are caught with evidence bundles, not unit-level green checks.</td>
+<td><a href="https://www.mabl.com/blog/why-our-pr-gate-has-17-tests">mabl</a> · <a href="https://netlify.apollo.io/tech-blog/how-we-enabled-reliable-testing-and-iteration-for-apollos-ai-assistant">Apollo</a></td>
 </tr>
 <tr>
 <td><a href="#12-per-change-ephemeral-runtime-with-agent-queryable-observability">12 · Ephemeral runtime</a></td>
 <td>A bootable per-change application instance with queryable logs, metrics and traces for verifying agents.</td>
 <td>Low</td>
 <td>Verification observes what the change did instead of inferring it from code.</td>
+<td><a href="https://vercel.com/docs/deployments/preview-deployments">Vercel · preview deployments</a></td>
 </tr>
 <tr>
 <td><a href="#13-progressive-delivery-feature-flags-canary-and-shadow-deployment-targeted-chaos-probes">13 · Progressive delivery</a></td>
 <td>Flags, shadow and canary stages with automated rollback; fault injection against high-churn modules.</td>
 <td>Medium</td>
 <td>Wrong behavior assumptions surface at small traffic exposure, not during incidents.</td>
+<td><a href="https://github.com/Netflix/chaosmonkey">Netflix · Chaos Monkey</a> · <a href="https://sre.google/sre-book/release-engineering/">Google · SRE book</a></td>
 </tr>
 <tr>
 <td><a href="#14-continuous-autonomous-audit-agents">14 · Audit agents</a></td>
 <td>An always-on agent scans merges against the threat model; sandbox-validated findings reach humans.</td>
 <td>Medium</td>
 <td>Confirmed exploits, not speculative warnings, land in the inbox.</td>
+<td><a href="https://openai.com/index/introducing-aardvark/">OpenAI · Aardvark</a> · <a href="https://github.com/openai/codex-security">openai/codex-security</a></td>
 </tr>
 <tr>
 <td><a href="#15-garbage-collection-agents-and-golden-principle-enforcement">15 · Cleanup agents</a></td>
 <td>Standing scan-and-fix agents open small diff-capped fix-up PRs that auto-merge on green checks.</td>
 <td>Medium</td>
 <td>Entropy is controlled daily instead of in a weekly manual ritual.</td>
+<td><a href="https://openai.com/index/harness-engineering/">OpenAI · harness post</a></td>
 </tr>
 <tr>
 <td><a href="#16-formal-methods-for-critical-invariants-tla-alloy">16 · Formal methods</a></td>
 <td>The few catastrophic invariants specified as mathematical models and exhaustively model-checked.</td>
 <td>Low</td>
 <td>Design-level counterexamples are found before implementation exists.</td>
+<td><a href="https://aws.amazon.com/blogs/storage/how-automated-reasoning-helps-us-innovate-at-s3-scale">AWS · S3</a> · <a href="https://www.mongodb.com/company/blog/engineering/conformance-checking-at-mongodb-testing-our-code-matches-our-tla-specs">MongoDB</a> · <a href="https://commandline.microsoft.com/agentic-software-engineering-large-scale-code-migration-language-modernization-spec-driven-development/">Microsoft</a></td>
 </tr>
 </tbody>
 </table></div>
