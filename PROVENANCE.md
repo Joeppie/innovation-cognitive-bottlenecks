@@ -119,6 +119,13 @@ deliberately excluded.
     such in the cell). Research in `docs/se-adoption-research.md`; every URL
     curl-verified 200 on 2026-12-07, bot-blocked sources dropped rather than
     shipped unverified.
+12. **Foreword.** At the owner's request, a foreword was added as the opening
+    section: humans as the fixed bottleneck; the Valley Falls 1853 railway
+    collision and the 1960 Staten Island air collision — both anecdotes taken
+    from the sourced cases in Part I, none invented; the conclusion that in
+    neither case was the bottleneck eliminated but addressed, that a similar
+    approach is inevitable for AI-generated change, and that this document
+    explores what the techniques might be.
 
 ## Model and inference
 

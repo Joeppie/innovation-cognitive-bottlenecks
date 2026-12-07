@@ -2,6 +2,51 @@
 
 Candidates, analysis, and combinations for the review bottleneck created by AI-generated code.
 
+## Foreword
+
+Humans are the bottleneck, but the work does not stop. Change has to keep flowing,
+and the people who can judge it are a fixed number. When the rate of change
+outruns the rate at which humans can understand and verify it, the result is not
+faster software but ununderstood software: drift, latent bugs, decisions no one
+holds in mind.
+
+This has happened before. In August 1853 two trains met head-on at Valley Falls
+because the conductors' watches were set to different local times; fourteen people
+died. Nobody was slow or careless in the old sense — the new timetable linked
+towns whose solar times no human could hold and convert reliably at speed. The
+fix was not faster clock-readers: one standard time fixed by agreement,
+distributed automatically by telegraph signal, and written into law so no local
+deviation could erode it.
+
+The sky met the same limit a century later. Jets and radar densified and
+quickened traffic while controllers identified each blip by radio and tracked it
+by hand-moving paper strips — they could not move fast enough by hand. In 1960 a
+collision over Staten Island killed 134 people, and an FAA task force reported the
+following year that controllers were already at capacity. The fix again was not
+faster controllers: consolidation under a single authority, aircraft
+transponders auto-reporting identity and altitude, computerized flight-data
+displays replacing the strips, and separation reduced to explicit mechanical
+rules a machine enforces. Air traffic today keeps its density with humans
+supervising exceptions rather than tracking every object by hand.
+
+In both cases the bottleneck was not eliminated. Humans still decide the
+standard, review the exceptions, and own the consequences. What changed is the
+machinery around them: output shrank to the form a human works with, verification
+moved into automated independent processes, and the standard was fixed centrally
+and codified so that compliance does not depend on a human judging every
+instance.
+
+Working with AI-generated code is the same shape of problem, probably worse:
+larger combinatorics, higher output rate, and behavior observable mainly through
+tests and telemetry rather than direct inspection. The same approach is
+inevitable — not because it is fashionable, but because it is what worked when
+the gap first appeared. This document explores what those techniques might be:
+the [candidate techniques](#part-ii-candidate-techniques) matched to the
+historical fixes, the [per-technique analysis](#part-iii-per-technique-analysis)
+of understanding, steering, and monitoring, and the [combinations and the
+overall stack](#part-iv-combinations-and-the-overall-stack) that approximate the
+scope the original fixes promised.
+
 ## Management summary
 
 **Problem.** AI systems now change code faster than human engineers can model, understand, or verify it. Reviews still happen, but between them code accumulates, architecture drifts, and bugs stay undiscovered or ununderstood. This is the same cognitive bottleneck that hit railways in the nineteenth century, weather prediction in the 1950s, air traffic control in the jet age, quantitative finance before 2008, and deep learning from 2012 — probably worse: higher output rates, a combinatorial domain, and system behavior observable only through tests and telemetry.
