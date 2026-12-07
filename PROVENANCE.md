@@ -109,6 +109,12 @@ deliberately excluded.
     separating sourced claims from extrapolation. The owner asked for this under
     a plain name: "methodology" or whatever makes best sense, "because thats a
     bad word".
+11. **Adoption column.** At the owner's request, the overview table gained a
+    "Used by (examples)" column: named organizations per technique linking to the
+    adopter's own blog, repo, or docs (two vendor case-study links are marked as
+    such in the cell). Research in `docs/se-adoption-research.md`; every URL
+    curl-verified 200 on 2026-12-07, bot-blocked sources dropped rather than
+    shipped unverified.
 
 ## Model and inference
 

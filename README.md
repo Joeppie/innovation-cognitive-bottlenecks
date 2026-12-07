@@ -43,6 +43,7 @@ These are the questions this repository answers, in the order they were asked:
 | `docs/se-combinations.md` | Phase 3: combinations, the overall stack, failure modes. |
 | `docs/se-framework-research.md` | Per-technique framework research: ease/effect ratings and usage statistics (GitHub stars, npm/PyPI/crates.io downloads, recency) collected 2026-12-07; unverifiable vendor figures marked (unverified). |
 | `docs/se-glossary-links.md` | Glossary URL map: 67 of 70 entries linked, every URL verified HTTP 200 on 2026-12-07; the three entries without a canonical source are listed in its Notes. |
+| `docs/se-adoption-research.md` | Adoption research behind the overview table's "Used by (examples)" column: named adopters per technique with primary-source URLs, every URL curl-verified 200 on 2026-12-07; dropped bot-blocked sources listed in Notes. |
 | `docs/figure-plan.md` | Where each figure belongs and why. |
 | `figures/` | D2 sources, rendered SVGs, and the two drawing scripts (source artifacts; SVGs are build outputs). |
 | `tooling/build_doc.py` | Markdown → HTML + PDF build (rail TOC, cards, chips, print CSS, weasyprint). |
