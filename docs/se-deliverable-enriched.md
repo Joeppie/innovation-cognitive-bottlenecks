@@ -16,6 +16,91 @@ Candidates, analysis, and combinations for the review bottleneck created by AI-g
 
 **Recommended first steps.** Adopt the [minimal five](#6-the-overall-stack); wire failure evidence from every stage back into the specs, the rule list, the reviewer's configuration, and the triage scores; and watch the [three named failure modes](#7-failure-modes) — Goodharted metrics, alert fatigue, stale specs — whose earliest signals are specified per technique in Part III. Honest limit: no combination proves absence of bugs; every green gate must be paired with a measured checker error rate, never with trust.
 
+## How this document was made
+
+This document maps five historical cases — situations where a technological
+innovation produced results faster than people could model, understand, or verify
+them — onto a stack of software-engineering techniques for the same problem in
+its current form: AI-generated code accumulating faster than human review can
+absorb it. It explores what the original cases' fixes actually did, which current
+techniques reproduce that effect in software engineering, how easy each is to
+adopt, and which combinations approximate the scope the original solutions
+promised.
+
+### The questions
+
+The questions this document answers, as asked:
+
+> Give me 5 examples of situations where technological innovation created a
+> cognitive bottleneck where it was difficult for people to model/understand and
+> verify the results being produced at a higher rate than previously, and 2-3 ways
+> for each in which this was addressed; list the 5 examples, but don't fully
+> elaborate, let a sub-agent handle that.
+
+> Okay, now, using this document as input; the problem software engineers have is
+> that they are just "checking" and unable to properly take into account reviews,
+> code changes, and architecture drift may occur and bugs/issues left undiscovered
+> and not understood. This is the same kind of cognitive drift, but probably worse.
+>
+> Look at the various solutions and create stubs or extrapolations on what should
+> be done? Start a sub-agent and collect different ideas people have (e.g. BDD),
+> mutation tests, and other things; make a list of potential candidates.
+>
+> Then start a subagent, with both documents as input and write, for each
+> individual element:
+>
+> 1: What can be done to come to a more manageable and "higher level"
+> understanding for software engineers to keep them in control and able to catch
+> up with the software changes made by AI systems?
+>
+> 2: How to continue steering this process?
+>
+> 3: what things to monitor and address if they change?
+>
+> Then, finally, start another sub-agent and see what combination of techniques
+> can approximate/achieve the same kind of solutions that the original scope of 5
+> issues promised.
+
+Later requests shaped the presentation: sources and background per technique,
+illustrations at meaningful anchors, an article-quality HTML and PDF, a
+navigable layout, an overview table of characteristics, named actively-used
+frameworks per technique, and linked glossary entries.
+
+### The approach
+
+- **Five historical cases:** a first single-agent run was discarded because the
+  five sections cross-contaminated; redone as five subagents, one case each,
+  identical self-contained prompts with no shared context (owner instruction:
+  independent, no cross-contamination).
+- **Candidate harvest:** one subagent collected current practice and research
+  ideas (BDD, mutation testing, property-based testing, contract testing, AI
+  review, progressive delivery, formal methods, …) into 16 candidates, each with
+  a pattern match against the five cases' fixes and a stub extrapolation.
+- **Per-technique analysis:** one subagent, both documents as input, answered the
+  three questions per technique — understanding, steering, monitoring.
+- **Combinations:** one subagent mapped technique combinations onto the five
+  cases' solution scopes, plus the overall stack and its failure modes.
+- **Enrichment and figures:** per-technique background, concrete examples,
+  sources and a glossary added by one agent; a figure plan written first, then
+  the figures drawn and inserted by another.
+- **Verification:** every in-place edit diff-checked; internal links
+  dead-target-checked and click-tested; layout checked by headless-browser
+  screenshots at desktop and phone widths; PDF page renders and bookmarks
+  inspected; external reference URLs checked reachable.
+- **Inference:** all generation ran on a local model on local hardware; no cloud
+  LLM API. Web sources were fetched directly for verification.
+
+### Scope and limits
+
+- The technique entries are stubs and extrapolations from the five cases'
+  patterns, not evaluated solutions; each entry marks what is sourced and what is
+  extrapolation.
+- Usage statistics for the named frameworks were collected on 2026-12-07 and
+  move; closed-core products carry qualitative recency evidence marked
+  (unverified).
+- The historical cases are retellings from the published sources cited per case,
+  not re-derivations.
+
 ## Part I — The problem and the historical pattern
 
 **Problem statement.** AI systems now write and change code faster than human engineers can model, understand, or verify it. Engineers are reduced to checking: pull-request reviews happen, but between reviews changes accumulate, architecture drifts, and bugs stay undiscovered or ununderstood. The domain is combinatorial (any change can interact with any other), output rates are far higher than in the five historical cases, and system behavior is observable mainly through tests and telemetry rather than direct inspection. This is the same cognitive drift as railway time, numerical weather prediction, jet-age ATC, pre-2008 risk models, and deep-learning black boxes — probably worse.
