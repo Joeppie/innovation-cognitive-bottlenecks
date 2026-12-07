@@ -6,6 +6,9 @@ the same fixes to software engineering in the age of AI-generated code.
 
 Live site: https://joeppie.github.io/innovation-cognitive-bottlenecks/
 
+Provenance — prompts, procedure, models, hardware, stack, and agentic
+instructions behind the article: [PROVENANCE.md](PROVENANCE.md)
+
 ## The research questions
 
 These are the questions this repository answers, in the order they were asked:

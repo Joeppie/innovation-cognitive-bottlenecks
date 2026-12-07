@@ -1,0 +1,132 @@
+# Provenance: how this article was generated
+
+This document records, for transparency, the prompts, procedure, models, hardware,
+software stack, and agentic instructions behind the published article. Personal
+identifiers, internal network addresses, credentials, and absolute home paths are
+deliberately excluded.
+
+## The research questions, in the order asked
+
+1. "Give me 5 examples of situations where technological innovation created a
+   cognitive bottleneck where it was difficult for people to model/understand and
+   verify the results being produced at a higher rate than previously, and 2-3 ways
+   for each in which this was addressed; list the 5 examples, but don't fully
+   elaborate, let a sub-agent handle that."
+2. "I wanted subagents so they'd work INDEPENDENTLY and not cross-contaminate.
+   throw away your result and try again." (After this, one subagent per historical
+   case, run with no shared context.)
+3. "Using this document as input; the problem software engineers have is that they
+   are just 'checking' and unable to properly take into account reviews, code
+   changes, and architecture drift ... Start a sub-agent and collect different
+   ideas people have (e.g. BDD), mutation tests, and other things; make a list of
+   potential candidates. Then start a sub-agent, with both documents as input and
+   write, for each individual element: 1: what can be done to come to a more
+   manageable and 'higher level' understanding for software engineers to keep them
+   in control and able to catch up with the software changes made by AI systems?
+   2: how to continue steering this process? 3: what things to monitor and address
+   if they change? Then, finally, start another sub-agent and see what combination
+   of techniques can approximate/achieve the same kind of solutions that the
+   original scope of 5 issues promised."
+4. "Make a single deliverable document. Management summary on top, produce that
+   after making the document."
+5. "Cite sources for each of the techniques and elements and provide short
+   background + illustrations, compile an HTML and a PDF out of it ... Take a pass
+   first, and identify where images should be added, and then in a second pass
+   (subagent?) add in images where they should exist. Also ... in the management
+   summary, add (hyperlinked) references to the low-hanging fruit/conclusion."
+6. "The HTML is lacking proper formatting for what should be internal hyperlinks,
+   also, wtf is 'Candidate 13'?" (Led to: every cross-reference a named internal
+   hyperlink.)
+7. "The overall HTML layout is rather lacking and hard to read ... Check how a
+   better document could be created." (Led to: three layout mockups presented for
+   choice; layout B — navigable docs — selected.)
+8. "The bold text feels and looks like it should have been subparagraphs?" (Led to:
+   the five bold blocks per technique converted from folded bullets to standalone
+   sub-paragraphs.)
+9. "I want it on a github io page ... place it into a new github repo ... and host
+   it through joeppie github account as a github pages."
+
+## Procedure
+
+1. **Five historical cases.** A first single-agent run produced all five sections
+   from one prompt; the user rejected it as cross-contaminated and it was thrown
+   away. Redone as five subagents, one case each, identical self-contained prompts
+   with no shared context; each wrote its own file; the main session assembled them
+   verbatim (verified: stripping the assembled figures reproduces the phase files
+   byte-for-byte; heading counts unchanged).
+2. **Consolidation.** The three phase documents were folded into one deliverable;
+   the management summary was written only after the body existed, then placed on
+   top.
+3. **Software-engineering analogue.** Three sequential subagents: candidate
+   harvest (16 techniques with pattern matches and stubs); per-technique analysis
+   (understanding / steering / monitoring); combinations, overall stack, failure
+   modes.
+4. **Enrichment and figures.** One subagent added per-technique background,
+   concrete examples, sources, and a glossary (diff-verified: zero altered lines).
+   The main session wrote the figure plan; a second subagent drew 11 figures
+   (D2 sources + native SVG), audited them, and inserted them at the planned
+   anchors.
+5. **Readability passes.** Internal cross-references converted to named internal
+   hyperlinks (verified: zero dead targets; click-tested in headless chromium);
+   list-structure bugs fixed (python-markdown folds lists that follow prose
+   without a blank line); bold blocks converted to sub-paragraphs.
+6. **Layout.** Three mockups presented for choice; layout B implemented as a
+   parameterized build script (rail TOC from document headings, cards, chips,
+   screen/print CSS).
+7. **Verification loop** (after every change): chromium headless screenshots at
+   desktop and 400px widths; puppeteer overflow probes (scrollWidth == clientWidth)
+   and click tests; pdftoppm page renders of the PDF looked at; PDF bookmarks
+   counted programmatically (pypdf); SVG audits (xmllint + scene-drawing audit
+   scripts) before figure insertion.
+8. **Publication.** Git repository under the joeppie account; GitHub Pages from
+   `main` at `/`; `tooling/publish.sh` rebuilds, commits, pushes.
+
+## Model and inference
+
+- All content generation ran on a **local** inference engine (basalt), no cloud LLM
+  API. Session model id `basalt-current`; served alias `qwen3.8-flash-next-unsloth-ud-q4_k_xl`;
+  per-slot context 500,000 tokens; engine service name "basalt".
+- Every subagent ran on the same model. Web search and web fetch were used for
+  source verification; the websearch integration was down during the first two
+  phases, so sources were gathered by direct fetch.
+
+## Hardware
+
+- Single-GPU workstation: NVIDIA GeForce RTX 5090 (32,607 MiB), local engine with
+  2 batch slots (main session + 2 concurrent subagents by user instruction).
+
+## Software stack
+
+- CachyOS Linux; OpenCode agent harness; OpenChamber app for chat, file panel, and
+  browser-panel attempts.
+- Build: python-markdown 3.x; weasyprint 70 (PDF: running heads, page numbers,
+  bookmarks); chromium 157 headless (screenshots, raster checks); puppeteer-core
+  (overflow probes, click tests); D2 0.10.1 and the scene-drawing skill's SVG audit
+  scripts; pdftoppm/pypdf for PDF checks.
+- Publication: git, GitHub CLI, GitHub Pages.
+
+## Agentic instructions used
+
+- OpenCode `AGENTS.md` core rules: slot budget (main + concurrent subagents),
+  background-by-default for shell work, scoped searches only, blast-radius stated
+  before state-changing commands, plain literal wording, and the integrity rule:
+  verify the claimed signal, not a proxy — report what a check does not measure.
+- Skills loaded: `basalt-server` (live slot/context state before sizing subagents),
+  `scene-drawing` (diagram toolchain and SVG passes discipline), `verify-web-work`
+  (serve, look, check, fix, re-check loop).
+- Subagent protocol: fresh context per agent; identical self-contained prompts
+  differing only in topic; independence enforced to prevent cross-contamination;
+  diff- and heading-count integrity checks after every in-place edit.
+
+## Honesty notes
+
+- The first five-case run was discarded for contamination, per the user.
+- One tasking prompt carried a wrong attribution hint (EARS notation); the
+  enrichment agent verified the correct origin (Mavin, Wilkinson, Harwood & Novak,
+  RE '09) and cited that instead.
+- The browser panel could not be driven from the web client, so visual verification
+  used headless chromium screenshots and page renders instead; this is stated in
+  the working notes, not hidden.
+- This repository's published commits contain the author's personal email address
+  in commit metadata; that exposure was surfaced to the owner before any history
+  rewrite was considered.
