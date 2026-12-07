@@ -910,8 +910,8 @@ Ordered by pipeline stage; click any element to open its section, and failure ev
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" role="img" aria-label="Flowchart of the overall stack: five pipeline stages, candidate elements as clickable chips, failure evidence feeding back into intake">
 <defs><marker id="stk-arw" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#334155"/></marker></defs>
 <style>.st{font:700 13px system-ui,sans-serif;fill:#102a43}.ch{font:11px system-ui,sans-serif;fill:#111827}.fb{font:italic 11px system-ui,sans-serif;fill:#475569}a{text-decoration:none}</style>
-<text class="st" x="10" y="24">1 · Specification &amp; change intake</text>
-<text class="st" x="205" y="24">2 · Pre-merge checking</text>
+<text class="st" x="10" y="24">1 · Intake &amp; specs</text>
+<text class="st" x="205" y="24">2 · Pre-merge</text>
 <text class="st" x="400" y="24">3 · Merge &amp; review</text>
 <text class="st" x="595" y="24">4 · Deployment</text>
 <text class="st" x="790" y="24">5 · Runtime &amp; drift</text>
