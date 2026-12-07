@@ -946,7 +946,7 @@ Ordered by pipeline stage; click any element to open its section, and failure ev
 <text class="fb" x="240" y="364">triage scores (9) · rollback evidence (13) · findings → threat model (14), triage (9)</text>
 <text class="fb" x="10" y="392">★ = the minimal viable five (2, 4, 8, 9, 13). Click any chip to open its section.</text>
 </svg>
-<figcaption><strong>Figure 10.</strong> The overall stack: five pipeline stages; every chip opens its technique section; the dashed red path is failure evidence feeding back into intake; ★ marks the minimal viable five.</figcaption>
+<figcaption><strong>Figure 9.</strong> The overall stack: five pipeline stages; every chip opens its technique section; the dashed red path is failure evidence feeding back into intake; ★ marks the minimal viable five.</figcaption>
 </figure>
 
 | # | Element | Stage(s) | Ease |
