@@ -81,6 +81,7 @@ code { font-family:'DejaVu Sans Mono', monospace; font-size:.85em; background:#e
 strong { color:#111; }
 .card p > strong:first-child { color:#102a43; }
 figure { background:#fff; border:1px solid #d8dee4; border-radius:6px; padding:.8rem; margin:1.2rem 0; break-inside:avoid; }
+figure img { display:block; max-width:100%; height:auto; margin:0 auto; }
 figcaption { font-size:.8rem; color:#555; margin-top:.5rem; }
 table { border-collapse:collapse; width:100%; font-size:.92em; }
 th, td { border:1px solid #ccc; padding:.35rem .5rem; text-align:left; }
