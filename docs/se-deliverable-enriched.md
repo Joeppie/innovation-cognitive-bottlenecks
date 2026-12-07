@@ -1106,10 +1106,10 @@ Terms used in this document that a reader might not know, in alphabetical order;
 
 This deliverable consolidates three working documents, kept alongside it in the same folder and unchanged:
 
-- [`[cognitive-bottlenecks.md](https://cognitive-bottlenecks.md)`](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/cognitive-bottlenecks.md) — the five historical cases, each researched independently by a separate agent
-- [`[se-candidates.md](https://se-candidates.md)`](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/se-candidates.md) — phase 1: the candidate harvest (source of [Part II](#part-ii-candidate-techniques))
-- [`[se-analysis.md](https://se-analysis.md)`](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/se-analysis.md) — phase 2: the per-technique analysis (source of [Part III](#part-iii-per-technique-analysis))
-- [`[se-combinations.md](https://se-combinations.md)`](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/se-combinations.md) — phase 3: the combinations and the overall stack (source of [Part IV](#part-iv-combinations-and-the-overall-stack))
+- [cognitive-bottlenecks.md](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/cognitive-bottlenecks.md) — the five historical cases, each researched independently by a separate agent
+- [se-candidates.md](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/se-candidates.md) — phase 1: the candidate harvest (source of [Part II](#part-ii-candidate-techniques))
+- [se-analysis.md](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/se-analysis.md) — phase 2: the per-technique analysis (source of [Part III](#part-iii-per-technique-analysis))
+- [se-combinations.md](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/se-combinations.md) — phase 3: the combinations and the overall stack (source of [Part IV](#part-iv-combinations-and-the-overall-stack))
 
 Sources fetched for the candidate harvest. Note on sourcing: the websearch integration returned no results for every query attempted; sources below were gathered by direct fetch.
 
@@ -1119,4 +1119,4 @@ Sources fetched for the candidate harvest. Note on sourcing: the websearch integ
 - OpenAI, "Introducing Aardvark: OpenAI's agentic security researcher," [openai.com](https://openai.com/index/introducing-aardvark/), 30 Oct 2025
 - CodeRabbit product pages (Review, Triage, Explain, Security, Verify), [coderabbit.ai](https://coderabbit.ai), accessed 7 Dec 2026
 - DORA research program page, [dora.dev/research](https://dora.dev/research) (2025 report summary: "AI acts as an amplifier, but the greatest returns come from focusing on the underlying sociotechnical systems")
-- Historical-case sources: listed per case in [`[cognitive-bottlenecks.md](https://cognitive-bottlenecks.md)`](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/cognitive-bottlenecks.md)
+- Historical-case sources: listed per case in [cognitive-bottlenecks.md](https://github.com/Joeppie/innovation-cognitive-bottlenecks/blob/main/docs/cognitive-bottlenecks.md)
