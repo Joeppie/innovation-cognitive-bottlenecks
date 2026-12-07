@@ -138,6 +138,43 @@ deliberately excluded.
     collision itself exists on Commons; an era engraving stands in, stated as such
     in the caption. The images live in `images/` at the repository root; every
     caption names its author, license, and Commons origin.
+14. **Image swaps, flowchart, durable links.** (Owner-directed, 2026-12-07.)
+    The Valley Falls era engraving (item 13) was replaced by the actual 1853 wreck
+    image (Providence & Worcester Railroad, L. Wright; public domain via Wikimedia
+    Commons, the image Wikipedia's Valley Falls article uses), shown at 480px; the
+    Staten Island case now shows the crash-site photograph (FAA, dated 1960-12-16)
+    via the public-domain Commons copy of the same photograph, because Picryl and
+    loc.gov bot-block this machine; the ENIAC image was also reduced. Every caption
+    now states what is in frame, when, by whom, and under which license, including
+    the owner-supplied attribution for the Fornebu radar photograph (Leif Krohn
+    Ørnelund, 2 June 1967). The old Figure 9 (stack-summary wall of text) was
+    replaced by a hand-built clickable SVG flowchart (five stages; chips link to
+    their sections; failure-evidence feedback path into intake; ★ minimal five)
+    plus a per-element ease table; the freed number 9 was reused. Every external
+    citation was given a durable link: first as glued "[arch]" Wayback text
+    markers, then, at the owner's request, replaced by a separate styled badge —
+    the Internet Archive favicon linking to the Wayback capture, hidden in print.
+    Three citations gained DOIs resolved via Crossref; 18 homepage-only publisher
+    links were redirected to the article actually cited on their line. A
+    Save-Page-Now sweep over the 189 unique external URLs the document references
+    was triggered the same day; the per-URL log ships in `docs/wayback-saves.log`
+    and failures are retried via their resolved targets.
+15. **What now section.** (Owner-directed, 2026-12-07.) A closing section,
+    "What now — Implementing the stack in your own repository", was added between
+    Part IV and the glossary: adoption in pipeline order with a PR walkthrough;
+    the standing-up performed by AI agents under the checker-independence invariant
+    one level up (propose/approve only, calibration against ground truth, versioned
+    and reviewed artifacts); the brownfield warn-to-block ramp; the honest degraded
+    backstop where flag infrastructure is absent; distribution of the standard as a
+    pinned, reviewed, owned artifact with reviewed cross-repository feedback; and
+    explicit bounds (the auto-merge lane unchanged per candidate 9, no effort
+    estimates). The owner's framing: leverage AI to implement the techniques, do
+    not hide from them. The material was mined by a subagent from the owner's
+    separate "AI-assisted code review" chat session; the owner directed that it be
+    folded into the document rather than shipped as a standalone report or a new
+    numbered candidate. The mining report ships in `docs/workflow-suggestions.md`;
+    it discloses that the mining agent read the document in full except the Part I
+    case narratives and the detail sections for candidates 5–7 and 11–12.
 
 ## Model and inference
 

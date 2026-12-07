@@ -1,0 +1,95 @@
+unique external urls referenced: 189
+001 save-triggered https://tech.cabify.com/blog/engineering/acceptance-testing-go-services-using-aceptadora
+001 save-triggered https://tech.cabify.com/blog/engineering/acceptance-testing-go-services-using-aceptadora
+002 save-triggered https://endjin.com/blog/2022/09/gherkin-executable-specifications-bdd-data-and-analytics
+003 save-triggered https://kiro.dev/docs/
+run-start remaining=186
+001 save-triggered https://github.com/github/spec-kit
+002 save-triggered https://openai.com/index/harness-engineering/
+003 save-triggered https://caddi.tech/2025/04/16/093000
+004 save-triggered https://waltz.finos.org/blog/waltz/dev/2019/01/20/arch-unit.html
+005 save-triggered https://www.atlassian.com/blog/atlassian-engineering/rovo-dev-cli-and-mutation-testing-to-write-better-tests
+006 save-triggered https://blog.sentry.io/mutation-testing-js-sdks
+007 save-triggered https://red.anthropic.com/2026/property-based-testing
+008 save-triggered https://www.hetzner.com/blog/cloud-api-backend-rewrite-and-property-based-testing/
+009 save-triggered https://rowzero.com/blog/property-based-testing
+010 save-triggered https://innovation.ebayinc.com/tech/engineering/api-evolution-with-confidence-a-case-study-of-contract-testing-adoption-at-ebay
+011 save-triggered https://technology.blog.gov.uk/2019/01/29/lessons-learnt-using-contract-testing-in-gov-uk-pay
+012 save-triggered https://blog.cloudflare.com/ai-code-review/
+013 save-triggered https://www.coderabbit.ai/case-studies/how-coderabbit-is-helping-swiggy-ship-faster
+014 save-triggered https://www.coderabbit.ai/case-studies/trivago-raises-the-floor-for-code-review-with-coderabbit
+015 save-triggered https://blog.traderspost.io/article/risk-proportional-review-for-ai-agents
+016 save-triggered https://developers.redhat.com/articles/2025/05/15/how-we-use-software-provenance-red-hat
+017 save-triggered https://www.datadoghq.com/blog/engineering/software-supply-chain-policy-enforcement/
+018 save-triggered https://www.adacore.com/blog/adacore-software-supply-chain-security-evolution
+019 save-triggered https://www.mabl.com/blog/why-our-pr-gate-has-17-tests
+020 save-triggered https://netlify.apollo.io/tech-blog/how-we-enabled-reliable-testing-and-iteration-for-apollos-ai-assistant
+021 save-triggered https://vercel.com/docs/deployments/preview-deployments
+022 save-triggered https://github.com/Netflix/chaosmonkey
+023 save-triggered https://sre.google/sre-book/release-engineering/
+024 save-triggered https://openai.com/index/introducing-aardvark/
+025 save-triggered https://github.com/openai/codex-security
+026 save-triggered https://aws.amazon.com/blogs/storage/how-automated-reasoning-helps-us-innovate-at-s3-scale
+027 save-triggered https://www.mongodb.com/company/blog/engineering/conformance-checking-at-mongodb-testing-our-code-matches-our-tla-specs
+028 save-triggered https://commandline.microsoft.com/agentic-software-engineering-large-scale-code-migration-language-modernization-spec-driven-development/
+029 save-triggered https://crates.io
+030 save-triggered https://github.com/cucumber/cucumber-js
+031 save-triggered https://github.com/cucumber/cucumber-jvm
+032 save-triggered https://pypi.org/project/pytest-bdd/
+033 save-triggered https://github.com/reqnroll/Reqnroll
+034 save-triggered https://dannorth.net/blog/introducing-bdd/
+035 save-triggered https://cucumber.io/docs/bdd/history/
+036 save-triggered https://agilealliance.org/glossary/bdd/
+037 save-http-202 https://doi.org/10.1109/RE.2009.9 (attempt 1)
+037 save-http-202 https://doi.org/10.1109/RE.2009.9 (attempt 2)
+037 save-FAILED https://doi.org/10.1109/RE.2009.9
+038 save-triggered https://kiro.dev/docs/specs/feature-specs/
+039 save-triggered https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html
+040 save-triggered https://github.com/Fission-AI/OpenSpec
+041 save-triggered https://github.com/bmad-code-org/BMAD-METHOD
+042 save-triggered https://kiro.dev
+043 save-triggered https://tessl.io
+044 save-triggered https://github.github.io/spec-kit
+045 save-triggered https://kiro.dev/blog/introducing-kiro/
+046 save-triggered https://tessl.io/blog/tessl-launches-spec-driven-framework-and-registry
+047 save-triggered https://github.com/npryce/adr-tools
+048 save-triggered https://github.com/backstage/backstage
+049 save-triggered https://www.mkdocs.org
+050 save-triggered https://github.com/squidfunk/mkdocs-material
+051 save-triggered https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+run-start remaining=136
+001 save-http-202 https://doi.org/10.1109/RE.2009.9 (attempt 1)
+001 save-http-202 https://doi.org/10.1109/RE.2009.9 (attempt 2)
+001 save-FAILED https://doi.org/10.1109/RE.2009.9
+002 already-archived https://gds-way.digital.cabinet-office.gov.uk/standards/architecture-decisions.html (closest 20261203222618)
+003 already-archived https://github.com/TNG/ArchUnit (closest 20260610233404)
+004 already-archived https://github.com/BenMorris/NetArchTest (closest 20260422033006)
+005 already-archived https://github.com/semgrep/semgrep (closest 20261202064843)
+006 already-archived https://github.com/SonarSource/sonarqube (closest 20261202055359)
+007 save-triggered https://github.com/astral-sh/ruff
+008 already-archived https://github.com/eslint/eslint (closest 20260928043449)
+009 already-archived https://archunit.org (closest 20261017154535)
+010 already-archived https://lexi-lambda.github.io (closest 20261028071446)
+011 already-archived https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/ (closest 20261206145408)
+012 already-archived https://github.com/boxed/mutmut (closest 20261202022842)
+013 already-archived https://github.com/hcoles/pitest (closest 20260722151248)
+014 already-archived https://stryker-mutator.io (closest 20261128043637)
+015 already-archived https://github.com/sourcefrog/cargo-mutants (closest 20261120014247)
+016 save-http-202 https://doi.org/10.1109/C-M.1978.218136 (attempt 1)
+016 save-http-202 https://doi.org/10.1109/C-M.1978.218136 (attempt 2)
+016 save-FAILED https://doi.org/10.1109/C-M.1978.218136
+017 save-http-403 https://doi.org/10.1016/j.infsof.2011.03.007 (attempt 1)
+017 save-http-403 https://doi.org/10.1016/j.infsof.2011.03.007 (attempt 2)
+017 save-FAILED https://doi.org/10.1016/j.infsof.2011.03.007
+018 already-archived https://pitest.org (closest 20261127060557)
+019 save-http-520 https://doi.org/10.1145/2931037.2948707 (attempt 1)
+019 save-http-520 https://doi.org/10.1145/2931037.2948707 (attempt 2)
+019 save-FAILED https://doi.org/10.1145/2931037.2948707
+020 save-triggered https://mutmut.readthedocs.io
+021 already-archived https://github.com/dubzzz/fast-check (closest 20260818132859)
+022 already-archived https://hypothesis.works (closest 20261130100919)
+023 already-archived https://jqwik.net (closest 20261203133312)
+024 save-http-520 https://doi.org/10.1145/351240.351266 (attempt 1)
+024 save-http-520 https://doi.org/10.1145/351240.351266 (attempt 2)
+024 save-FAILED https://doi.org/10.1145/351240.351266
+025 save-triggered https://doi.org/10.21105/joss.01891
