@@ -39,6 +39,27 @@ body = re.sub(
     flags=re.S,
 )
 
+
+# separate styled badge after every external citation: the Internet Archive
+# favicon linking to the Wayback capture, instead of glued "[arch]" text
+def arch_badge(m):
+    href, inner = m.group(1), m.group(2)
+    if href.startswith("https://web.archive.org/"):
+        return m.group(0)
+    if "github.com/Joeppie/" in href or "joeppie.github.io" in href:
+        return m.group(0)
+    return (
+        m.group(0)
+        + '<a class="arch" href="https://web.archive.org/web/2026/'
+        + href
+        + '" aria-label="Archived copy at the Internet Archive" title="Archived copy at the Internet Archive"><img src="images/wayback-icon.png" alt="" width="16" height="16"></a>'
+    )
+
+
+body = re.sub(
+    r'<a href="(https?://[^"]+)"[^>]*>(.*?)</a>', arch_badge, body, flags=re.S
+)
+
 # rail TOC from the document's own headings
 heads = [
     (int(m.group(1)), m.group(2), re.sub(r"<[^>]+>", "", m.group(3)))
@@ -82,6 +103,9 @@ strong { color:#111; }
 .card p > strong:first-child { color:#102a43; }
 figure { background:#fff; border:1px solid #d8dee4; border-radius:6px; padding:.8rem; margin:1.2rem 0; break-inside:avoid; }
 figure img { display:block; max-width:100%; height:auto; margin:0 auto; }
+a.arch { margin-left:.3em; text-decoration:none; opacity:.7; }
+a.arch:hover { opacity:1; }
+a.arch img { width:16px; height:16px; vertical-align:-2px; border:0; }
 figcaption { font-size:.8rem; color:#555; margin-top:.5rem; }
 table { border-collapse:collapse; width:100%; font-size:.92em; }
 th, td { border:1px solid #ccc; padding:.35rem .5rem; text-align:left; }
@@ -119,6 +143,7 @@ blockquote p { margin:.5em 0; }
   .card { border:1px solid #888; border-radius:4px; padding:.6rem .8rem; margin:.8rem 0; background:#fff; break-inside:auto; }
   .chip { display:inline-block; min-width:1.4em; text-align:center; background:#102a43; color:#fff; border-radius:999px; font-size:.75em; padding:.1em .5em; margin-right:.4em; }
   a { color:#111; }
+  a.arch { display:none; }
   h2 { break-after:avoid; }
   h3 { break-after:avoid; }
 }
