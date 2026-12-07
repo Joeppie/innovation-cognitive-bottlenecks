@@ -101,6 +101,14 @@ deliberately excluded.
    sites, every URL verified HTTP 200 by curl the same day (67 of 70 entries;
    Drift, Ephemeral environment and Round-trip property have no canonical source
    and were left unlinked — `docs/se-glossary-links.md`).
+10. **Questions and method section.** At the owner's request, a "How this
+    document was made" section was added high in the document (right after the
+    management summary): what the document explores, the owner's research
+    questions quoted verbatim, the phase-by-phase approach including the
+    discarded contaminated first run, and an explicit scope-and-limits note
+    separating sourced claims from extrapolation. The owner asked for this under
+    a plain name: "methodology" or whatever makes best sense, "because thats a
+    bad word".
 
 ## Model and inference
 
