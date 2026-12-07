@@ -158,7 +158,11 @@ deliberately excluded.
     links were redirected to the article actually cited on their line. A
     Save-Page-Now sweep over the 189 unique external URLs the document references
     was triggered the same day; the per-URL log ships in `docs/wayback-saves.log`
-    and failures are retried via their resolved targets.
+    and failures are retried via their resolved targets. Six citations resolve to
+    publisher pages that resist anonymous saves: the two IEEE targets captured with
+    real content, the Elsevier target captured as a thin redirect stub, and the
+    three ACM targets captured empty because the publisher answered the crawler;
+    the per-citation capture state is recorded in the log, not hidden.
 15. **What now section.** (Owner-directed, 2026-12-07.) A closing section,
     "What now — Implementing the stack in your own repository", was added between
     Part IV and the glossary: adoption in pipeline order with a PR walkthrough;

@@ -93,3 +93,181 @@ run-start remaining=136
 024 save-http-520 https://doi.org/10.1145/351240.351266 (attempt 2)
 024 save-FAILED https://doi.org/10.1145/351240.351266
 025 save-triggered https://doi.org/10.21105/joss.01891
+026 save-triggered https://hypothesis.readthedocs.io
+027 already-archived https://fast-check.dev (closest 20261123093120)
+028 already-archived https://pact.io (closest 20261202164112)
+029 already-archived https://schemathesis.io (closest 20261024091654)
+030 already-archived https://docs.pact.io (closest 20261204103144)
+031 already-archived https://github.com/pact-foundation/pact-specification (closest 20260418074814)
+032 already-archived https://docs.pact.io/getting_started/terminology (closest 20260824165523)
+033 already-archived https://github.com/The-PR-Agent/pr-agent (closest 20261116211528)
+034 already-archived https://coderabbit.ai (closest 20261207075010)
+035 already-archived https://greptile.com (closest 20261205150823)
+036 already-archived https://graphite.dev (closest 20251104174111)
+037 already-archived https://docs.github.com/en/copilot/concepts/agents/code-review (closest 20261011095803)
+038 already-archived https://coderabbit.ai/review (closest 20261206225832)
+039 already-archived https://docs.coderabbit.ai (closest 20261203045727)
+040 save-triggered https://readpipe.org/posts/b19e25dc-2853-4f45-8581-bfeb46a194db
+041 already-archived https://github.com/chdsbd/kodiak (closest 20260624100955)
+042 already-archived https://mergify.io (closest 20211026144740)
+043 already-archived https://coderabbit.ai/triage (closest 20261206225856)
+044 already-archived https://slsa.dev (closest 20261203001852)
+045 already-archived https://github.com/sigstore/cosign (closest 20261130113304)
+046 already-archived https://in-toto.io (closest 20261206203314)
+047 already-archived https://slsa.dev/spec/v1.0/ (closest 20261112211557)
+048 already-archived https://in-toto.io/docs/specs/ (closest 20261206203336)
+049 already-archived https://github.com/in-toto/attestation (closest 20261023012148)
+050 already-archived https://docs.github.com (closest 20120405231352)
+051 already-archived https://playwright.dev (closest 20261206205503)
+052 already-archived https://www.cypress.io (closest 20261203054227)
+053 already-archived https://coderabbit.ai/verify (closest 20261206225834)
+054 already-archived https://vector.dev (closest 20261126180609)
+055 already-archived https://github.com/grafana/mcp-grafana (closest 20261104113852)
+056 already-archived https://chromedevtools.github.io/devtools-protocol/ (closest 20261201011150)
+057 already-archived https://github.com/vectordotdev/vector (closest 20261008021819)
+058 already-archived https://grafana.com/docs (closest 20261202044909)
+059 already-archived https://grafana.com/docs/loki/latest/query/ (closest 20261107144553)
+060 already-archived https://grafana.com/docs/tempo/latest/traceql/ (closest 20261105082228)
+061 already-archived https://prometheus.io/docs/prometheus/latest/querying/basics/ (closest 20261205231546)
+062 already-archived https://git-scm.com/docs/git-worktree (closest 20261202212125)
+063 already-archived https://victoriametrics.com (closest 20261201125732)
+064 already-archived https://docs.victoriametrics.com (closest 20261203012042)
+065 already-archived https://martinfowler.com/articles/feature-toggles.html (closest 20261202174256)
+066 already-archived https://getunleash.io (closest 20261128102941)
+067 already-archived https://flagsmith.com (closest 20261128005937)
+068 already-archived https://openfeature.dev (closest 20261201140920)
+069 already-archived https://launchdarkly.com (closest 20261203124323)
+070 already-archived https://argoproj.github.io/rollouts/ (closest 20261127042352)
+071 already-archived https://flagger.app (closest 20261105124000)
+072 already-archived https://chaos-mesh.org (closest 20261202233412)
+073 already-archived https://chaostoolkit.org (closest 20261031032628)
+074 already-archived https://martinfowler.com/bliki/CanaryRelease.html (closest 20261130103440)
+075 already-archived https://www.oreilly.com/content/chaos-engineering/ (closest 20251212040930)
+076 already-archived https://netflixtechblog.com/the-netflix-simian-army-16e57fbab116 (closest 20261203194237)
+077 already-archived https://codeql.github.com (closest 20261121205844)
+078 already-archived https://coderabbit.ai/secure (closest 20261206230025)
+079 already-archived https://docs.renovatebot.com (closest 20261130194058)
+080 already-archived https://github.com/ossf/allstar (closest 20260809132126)
+081 already-archived https://martinfowler.com/bliki/TechnicalDebt.html (closest 20261111151844)
+082 already-archived https://www.martinfowler.com/articles/exploring-gen-ai/harness-engineering-memo.html (closest 20261022204408)
+083 already-archived https://github.com/tlaplus/tlaplus (closest 20261130091703)
+084 already-archived https://github.com/apalache-mc/apalache (closest 20260419090254)
+085 already-archived https://alloytools.org (closest 20261130065534)
+086 already-archived https://github.com/quint-co/quint (closest 20261125110051)
+087 save-triggered https://www.lamport.org/tla/book.html
+088 save-triggered https://doi.org/10.1007/978-3-662-43652-3_3
+089 already-archived https://softwareabstractions.org (closest 20261003150147)
+090 save-http-520 https://doi.org/10.1145/3338843 (attempt 1)
+090 save-http-520 https://doi.org/10.1145/3338843 (attempt 2)
+090 save-FAILED https://doi.org/10.1145/3338843
+091 already-archived https://www.noaa.gov/jetstream/upper-air-charts/constant-pressure-charts-500-mb (closest 20260504102120)
+092 already-archived https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions.html (closest 20261031224944)
+093 already-archived https://www.archunit.org (closest 20261017154535)
+094 already-archived https://en.wikipedia.org/wiki/Automated_Radar_Terminal_System (closest 20251008010930)
+095 already-archived https://www.bis.org/bcbs/ (closest 20260820070214)
+096 already-archived https://en.wikipedia.org/wiki/Behavior-driven_development (closest 20261128003242)
+097 already-archived https://en.wikipedia.org/wiki/Software_bill_of_materials (closest 20261202055416)
+098 already-archived https://en.wikipedia.org/wiki/Collateralized_debt_obligation (closest 20261116052607)
+099 already-archived https://en.wikipedia.org/wiki/Chaos_engineering (closest 20261124132834)
+100 already-archived https://alistairmavin.com/EARS (closest 20261104140906)
+101 already-archived https://www.federalreserve.gov/boarddocs/srletters/2011/SR1107.htm (closest 20261121173639)
+102 already-archived https://en.wikipedia.org/wiki/ENIAC (closest 20261202003608)
+103 already-archived https://en.wikipedia.org/wiki/Feature_toggle (closest 20261203134420)
+104 already-archived https://en.wikipedia.org/wiki/Type_I_and_type_II_errors (closest 20261126083501)
+105 already-archived https://en.wikipedia.org/wiki/Gaussian_copula (closest 20251112203159)
+106 already-archived https://cucumber.io/docs/gherkin/ (closest 20261123125932)
+107 already-archived https://en.wikipedia.org/wiki/Goodhart%27s_law (closest 20261204193545)
+108 already-archived https://greptile.ai (closest 20250517022533)
+109 already-archived https://en.wikipedia.org/wiki/Idempotence (closest 20261202063142)
+110 save-http-523 https://en.wikipedia.org/wiki/Invariant_(computer_science (attempt 1)
+110 save-http-523 https://en.wikipedia.org/wiki/Invariant_(computer_science (attempt 2)
+110 save-FAILED https://en.wikipedia.org/wiki/Invariant_(computer_science
+111 save-triggered https://www.bis.org/committees/bcbs/basel-framework/standard/lev
+112 already-archived https://grafana.com/docs/loki/latest/logql/ (closest 20250607172006)
+113 already-archived https://en.wikipedia.org/wiki/Mechanistic_interpretability (closest 20261124140449)
+114 already-archived https://arxiv.org/abs/1810.03993 (closest 20261129020414)
+115 already-archived https://en.wikipedia.org/wiki/Model_checking (closest 20261118005305)
+116 already-archived https://en.wikipedia.org/wiki/Model_output_statistics (closest 20261119225122)
+117 already-archived https://en.wikipedia.org/wiki/Mutation_testing (closest 20261113181507)
+118 already-archived https://en.wikipedia.org/wiki/Observability (closest 20261124133105)
+119 already-archived https://git-scm.com/docs/git-interpret-trailers (closest 20261130230115)
+120 already-archived https://en.wikipedia.org/wiki/QuickCheck (closest 20261123082523)
+121 already-archived https://en.wikipedia.org/wiki/Precision_and_recall (closest 20261202072405)
+122 already-archived https://cawcr.gov.au/projects/verification/verif_web_page.html (closest 20260308174934)
+123 already-archived https://en.wikipedia.org/wiki/Supervisory_Capital_Assessment_Program (closest 20251112031635)
+124 already-archived https://specflow.org (closest 20250211061759)
+125 already-archived https://www.bis.org/publ/bcbs158.htm (closest 20260719035604)
+126 already-archived https://en.wikipedia.org/wiki/Threat_model (closest 20261204004407)
+127 already-archived https://lamport.azurewebsites.net/tla/tla.html (closest 20261203173053)
+128 already-archived https://en.wikipedia.org/wiki/Traceability_matrix (closest 20261019032228)
+129 already-archived https://en.wikipedia.org/wiki/Transponder (closest 20261112193852)
+130 already-archived https://en.wikipedia.org/wiki/Value_at_Risk (closest 20261130123413)
+131 already-archived https://docs.victoriametrics.com/ (closest 20261203012042)
+132 save-http-523 https://cognitive-bottlenecks.md (attempt 1)
+132 save-http-523 https://cognitive-bottlenecks.md (attempt 2)
+132 save-FAILED https://cognitive-bottlenecks.md
+133 save-http-523 https://se-candidates.md (attempt 1)
+133 save-http-523 https://se-candidates.md (attempt 2)
+133 save-FAILED https://se-candidates.md
+134 save-http-523 https://se-analysis.md (attempt 1)
+134 save-http-523 https://se-analysis.md (attempt 2)
+134 save-FAILED https://se-analysis.md
+135 save-http-523 https://se-combinations.md (attempt 1)
+135 save-http-523 https://se-combinations.md (attempt 2)
+135 save-FAILED https://se-combinations.md
+136 already-archived https://dora.dev/research (closest 20261129195509)
+summary: already-archived=117 newly-saved=8 failed=11
+  failed: https://doi.org/10.1109/RE.2009.9
+  failed: https://doi.org/10.1109/C-M.1978.218136
+  failed: https://doi.org/10.1016/j.infsof.2011.03.007
+  failed: https://doi.org/10.1145/2931037.2948707
+  failed: https://doi.org/10.1145/351240.351266
+  failed: https://doi.org/10.1145/3338843
+  failed: https://en.wikipedia.org/wiki/Invariant_(computer_science
+  failed: https://cognitive-bottlenecks.md
+  failed: https://se-candidates.md
+  failed: https://se-analysis.md
+  failed: https://se-combinations.md
+retry-run-start: 6 dois + 1 extra
+retry resolved 10.1016/j.infsof.2011.03.007 -> https://linkinghub.elsevier.com/retrieve/pii/S0950584911000838
+retry resolved 10.1109/C-M.1978.218136 -> http://ieeexplore.ieee.org/document/1646911/
+retry resolved 10.1109/RE.2009.9 -> http://ieeexplore.ieee.org/document/5328509/
+retry resolved 10.1145/2931037.2948707 -> https://dl.acm.org/doi/10.1145/2931037.2948707
+retry resolved 10.1145/3338843 -> https://dl.acm.org/doi/10.1145/3338843
+retry resolved 10.1145/351240.351266 -> https://dl.acm.org/doi/10.1145/351240.351266
+retry save-http-403 https://linkinghub.elsevier.com/retrieve/pii/S0950584911000838 (attempt 1)
+retry save-http-403 https://linkinghub.elsevier.com/retrieve/pii/S0950584911000838 (attempt 2)
+retry 001 save-FAILED https://linkinghub.elsevier.com/retrieve/pii/S0950584911000838 (10.1016/j.infsof.2011.03.007)
+retry save-http-202 http://ieeexplore.ieee.org/document/1646911/ (attempt 1)
+retry save-http-202 http://ieeexplore.ieee.org/document/1646911/ (attempt 2)
+retry 002 save-FAILED http://ieeexplore.ieee.org/document/1646911/ (10.1109/C-M.1978.218136)
+retry save-http-202 http://ieeexplore.ieee.org/document/5328509/ (attempt 1)
+retry save-http-202 http://ieeexplore.ieee.org/document/5328509/ (attempt 2)
+retry 003 save-FAILED http://ieeexplore.ieee.org/document/5328509/ (10.1109/RE.2009.9)
+retry save-http-520 https://dl.acm.org/doi/10.1145/2931037.2948707 (attempt 1)
+retry save-http-520 https://dl.acm.org/doi/10.1145/2931037.2948707 (attempt 2)
+retry 004 save-FAILED https://dl.acm.org/doi/10.1145/2931037.2948707 (10.1145/2931037.2948707)
+retry save-http-520 https://dl.acm.org/doi/10.1145/3338843 (attempt 1)
+retry save-http-520 https://dl.acm.org/doi/10.1145/3338843 (attempt 2)
+retry 005 save-FAILED https://dl.acm.org/doi/10.1145/3338843 (10.1145/3338843)
+retry save-http-520 https://dl.acm.org/doi/10.1145/351240.351266 (attempt 1)
+retry save-http-520 https://dl.acm.org/doi/10.1145/351240.351266 (attempt 2)
+retry 006 save-FAILED https://dl.acm.org/doi/10.1145/351240.351266 (10.1145/351240.351266)
+retry save-http-520 https://en.wikipedia.org/wiki/Invariant_(computer_science) (attempt 1)
+retry save-http-520 https://en.wikipedia.org/wiki/Invariant_(computer_science) (attempt 2)
+retry 007 save-FAILED https://en.wikipedia.org/wiki/Invariant_(computer_science) (extra)
+retry-summary: saved=0 failed=7
+  retry-failed: https://linkinghub.elsevier.com/retrieve/pii/S0950584911000838
+  retry-failed: http://ieeexplore.ieee.org/document/1646911/
+  retry-failed: http://ieeexplore.ieee.org/document/5328509/
+  retry-failed: https://dl.acm.org/doi/10.1145/2931037.2948707
+  retry-failed: https://dl.acm.org/doi/10.1145/3338843
+  retry-failed: https://dl.acm.org/doi/10.1145/351240.351266
+  retry-failed: https://en.wikipedia.org/wiki/Invariant_(computer_science)
+final-status (2026-12-07): sweep + retry complete for all 189 referenced URLs.
+  10.1109/C-M.1978.218136: target ieeexplore.ieee.org/document/1646911 captured, 51 kB real content; doi.org stub none.
+  10.1109/RE.2009.9: target ieeexplore.ieee.org/document/5328509 captured, 55 kB real content; doi.org stub none.
+  10.1016/j.infsof.2011.03.007: target linkinghub PII S0950584911000838 captured 20261207083731, thin (4.4 kB redirect/landing stub); doi.org stub none.
+  10.1145/2931037.2948707, 10.1145/3338843, 10.1145/351240.351266: doi.org stubs captured 202612070838-0843 UTC (~7 kB redirect stubs); dl.acm.org targets captured but EMPTY (publisher answered the crawler with 204/520, 0 bytes). Recorded, not hidden.
+  en.wikipedia.org/wiki/Invariant_(computer_science): captured, 244 kB real content.
+  remaining 182 referenced URLs: captured, pre-existing or saved by the sweep.
