@@ -45,6 +45,11 @@ deliberately excluded.
    sub-paragraphs.)
 9. "I want it on a github io page ... place it into a new github repo ... and host
    it through joeppie github account as a github pages."
+10. "It would be helpful to have a nice table for their characteristics in how easy
+    to implement they are, and their effect, and a short summary of WHAT it is ...
+    name actual frameworks that have relevant/recent activity and score well in
+    google search/usage statistics ... Appendix — Glossary should also have links to
+    actually visitable sites."
 
 ## Procedure
 
@@ -80,6 +85,16 @@ deliberately excluded.
    scripts) before figure insertion.
 8. **Publication.** Git repository under the joeppie account; GitHub Pages from
    `main` at `/`; `tooling/publish.sh` rebuilds, commits, pushes.
+9. **Overview, frameworks, glossary links.** An overview table (what it is / ease /
+   effect / link) was added at the top of Part II, and a "Named frameworks and
+   tooling" paragraph inside each technique section. The framework statistics were
+   collected 2026-12-07 by a research subagent via the authenticated GitHub API,
+   the npm registry, PyPI and crates.io; closed-core products carry qualitative
+   recency evidence marked (unverified), and no figure was invented
+   (`docs/se-framework-research.md`). Glossary entries were linked to reference
+   sites, every URL verified HTTP 200 by curl the same day (67 of 70 entries;
+   Drift, Ephemeral environment and Round-trip property have no canonical source
+   and were left unlinked — `docs/se-glossary-links.md`).
 
 ## Model and inference
 
