@@ -129,4 +129,4 @@ deliberately excluded.
   the working notes, not hidden.
 - This repository's published commits contain the author's personal email address
   in commit metadata; that exposure was surfaced to the owner before any history
-  rewrite was considered.
+  rewrite was considered, and the owner chose to keep the email as-is.
