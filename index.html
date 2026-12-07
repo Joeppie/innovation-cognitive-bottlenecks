@@ -137,7 +137,7 @@ h3 { bookmark-level:2; }
 <a class="lvl1" href="#sources-and-working-documents">Sources and working documents</a><div class="subs">
 </div></details>
 <main>
-<div class="topbar"><h1>Keeping software engineers in control of AI-generated change</h1><div class="meta">16 techniques · 17 figures · 70 glossary entries · December 2026</div></div>
+<div class="topbar"><h1>Keeping software engineers in control of AI-generated change</h1><div class="meta">16 techniques · 18 figures · 70 glossary entries · December 2026</div></div>
 <h1 id="keeping-software-engineers-in-control-of-ai-generated-change">Keeping software engineers in control of AI-generated change</h1>
 <p>Candidates, analysis, and combinations for the review bottleneck created by AI-generated code.</p>
 <h2 id="foreword">Foreword</h2>
@@ -881,10 +881,11 @@ THEOREM Spec =&gt; NoLostMsgs   (* model-checked before implementation exists *)
 <p><strong>(c) Residual gap.</strong> Full traceability is impossible here too: the summary and the formal model are approximations. The model can drift from the implementation (<a href="#16-formal-methods-for-critical-invariants-tla-alloy_1">Part III §16 — formal methods</a>(b)), and the LLM translating requirements into the formal spec can itself be wrong, so the model inherits producer errors unless checked independently. Behavioral testing covers stated properties and modeled paths; a bug outside the stated invariant set passes every gate. A checkable claim can be true and still incomplete.</p>
 </div><div class="card"><h3 id="6-the-overall-stack"><span class="chip">6</span> The overall stack</h3>
 <p>Ordered by pipeline stage; click any element to open its section, and failure evidence from every stage feeds back into intake.</p>
-<p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" role="img" aria-label="Flowchart of the overall stack: five pipeline stages, candidate elements as clickable chips, failure evidence feeding back into intake">
-<defs><marker id="stk-arw" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#334155"/></marker></defs></p>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" role="img" aria-label="Flowchart of the overall stack: five pipeline stages, candidate elements as clickable chips, failure evidence feeding back into intake">
+<defs><marker id="stk-arw" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#334155"/></marker></defs>
 <style>.st{font:700 13px system-ui,sans-serif;fill:#102a43}.ch{font:11px system-ui,sans-serif;fill:#111827}.fb{font:italic 11px system-ui,sans-serif;fill:#475569}a{text-decoration:none}</style>
-<p><text class="st" x="10" y="24">1 · Specification &amp; change intake</text>
+<text class="st" x="10" y="24">1 · Specification &amp; change intake</text>
 <text class="st" x="205" y="24">2 · Pre-merge checking</text>
 <text class="st" x="400" y="24">3 · Merge &amp; review</text>
 <text class="st" x="595" y="24">4 · Deployment</text>
@@ -919,7 +920,10 @@ THEOREM Spec =&gt; NoLostMsgs   (* model-checked before implementation exists *)
 <text class="fb" x="240" y="348">failure evidence feeds back into intake: failures → specs &amp; rules (1, 2, 4) · reviewer config (8) ·</text>
 <text class="fb" x="240" y="364">triage scores (9) · rollback evidence (13) · findings → threat model (14), triage (9)</text>
 <text class="fb" x="10" y="392">★ = the minimal viable five (2, 4, 8, 9, 13). Click any chip to open its section.</text>
-</svg></p>
+</svg>
+<figcaption><strong>Figure 10.</strong> The overall stack: five pipeline stages; every chip opens its technique section; the dashed red path is failure evidence feeding back into intake; ★ marks the minimal viable five.</figcaption>
+</figure>
+
 <div class="table-scroll"><table>
 <thead>
 <tr>

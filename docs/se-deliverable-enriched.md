@@ -906,6 +906,7 @@ Each of the five historical cases solved its cognitive bottleneck by changing wh
 
 Ordered by pipeline stage; click any element to open its section, and failure evidence from every stage feeds back into intake.
 
+<figure>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" role="img" aria-label="Flowchart of the overall stack: five pipeline stages, candidate elements as clickable chips, failure evidence feeding back into intake">
 <defs><marker id="stk-arw" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#334155"/></marker></defs>
 <style>.st{font:700 13px system-ui,sans-serif;fill:#102a43}.ch{font:11px system-ui,sans-serif;fill:#111827}.fb{font:italic 11px system-ui,sans-serif;fill:#475569}a{text-decoration:none}</style>
@@ -945,6 +946,8 @@ Ordered by pipeline stage; click any element to open its section, and failure ev
 <text class="fb" x="240" y="364">triage scores (9) · rollback evidence (13) · findings → threat model (14), triage (9)</text>
 <text class="fb" x="10" y="392">★ = the minimal viable five (2, 4, 8, 9, 13). Click any chip to open its section.</text>
 </svg>
+<figcaption><strong>Figure 10.</strong> The overall stack: five pipeline stages; every chip opens its technique section; the dashed red path is failure evidence feeding back into intake; ★ marks the minimal viable five.</figcaption>
+</figure>
 
 | # | Element | Stage(s) | Ease |
 | --- | --- | --- | --- |
