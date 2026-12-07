@@ -4,48 +4,40 @@ Candidates, analysis, and combinations for the review bottleneck created by AI-g
 
 ## Foreword
 
-Humans are the bottleneck, but the work does not stop. Change has to keep flowing,
-and the people who can judge it are a fixed number. When the rate of change
-outruns the rate at which humans can understand and verify it, the result is not
-faster software but ununderstood software: drift, latent bugs, decisions no one
-holds in mind.
+In August 1853 two trains met head-on at Valley Falls because the conductors'
+watches showed different times. Nobody was slow. That was the problem: the new
+timetable linked towns whose solar times no human could hold and convert reliably
+at speed, and fourteen people died of arithmetic.
 
-This has happened before. In August 1853 two trains met head-on at Valley Falls
-because the conductors' watches were set to different local times; fourteen people
-died. Nobody was slow or careless in the old sense — the new timetable linked
-towns whose solar times no human could hold and convert reliably at speed. The
-fix was not faster clock-readers: one standard time fixed by agreement,
-distributed automatically by telegraph signal, and written into law so no local
-deviation could erode it.
+<figure>
+<img src="images/railway-era.jpg" alt="Mid-nineteenth-century engraving of the Britannia tubular bridge railway">
+<figcaption><strong>The railway that invented standard time.</strong> Mid-nineteenth-century railway: the Britannia tubular bridge, engraving by W. H. Lizars, public domain, via Wikimedia Commons. No image of the Valley Falls collision itself is known on Commons; this sets the scene in which local solar times met at speed.</figcaption>
+</figure>
 
-The sky met the same limit a century later. Jets and radar densified and
-quickened traffic while controllers identified each blip by radio and tracked it
-by hand-moving paper strips — they could not move fast enough by hand. In 1960 a
-collision over Staten Island killed 134 people, and an FAA task force reported the
-following year that controllers were already at capacity. The fix again was not
-faster controllers: consolidation under a single authority, aircraft
-transponders auto-reporting identity and altitude, computerized flight-data
-displays replacing the strips, and separation reduced to explicit mechanical
-rules a machine enforces. Air traffic today keeps its density with humans
-supervising exceptions rather than tracking every object by hand.
+A century later the sky met the same limit. Jets and radar densified and quickened
+traffic while controllers identified each blip by radio and tracked it by
+hand-moving paper strips; in 1960 a collision over Staten Island killed 134
+people, and the FAA reported the year after that controllers were already at
+capacity. Again nobody was slow in the old sense — the rate of change simply
+outran the rate at which hands could track it.
 
-In both cases the bottleneck was not eliminated. Humans still decide the
-standard, review the exceptions, and own the consequences. What changed is the
-machinery around them: output shrank to the form a human works with, verification
-moved into automated independent processes, and the standard was fixed centrally
-and codified so that compliance does not depend on a human judging every
-instance.
+In both cases the bottleneck was not eliminated, and it was not meant to be.
+Humans are a fixed number; the fix was to change the machinery around them:
+shrink output to the form a human works with, move verification into automated
+independent processes, and fix the standard centrally so compliance does not
+depend on a human judging every instance. Humans still set the standard, review
+the exceptions, and own the consequences — they just stopped being the tracking
+layer.
 
-Working with AI-generated code is the same shape of problem, probably worse:
-larger combinatorics, higher output rate, and behavior observable mainly through
-tests and telemetry rather than direct inspection. The same approach is
-inevitable — not because it is fashionable, but because it is what worked when
-the gap first appeared. This document explores what those techniques might be:
-the [candidate techniques](#part-ii-candidate-techniques) matched to the
-historical fixes, the [per-technique analysis](#part-iii-per-technique-analysis)
-of understanding, steering, and monitoring, and the [combinations and the
-overall stack](#part-iv-combinations-and-the-overall-stack) that approximate the
-scope the original fixes promised.
+AI-generated code is the same shape of problem: larger combinatorics, higher
+output rate, behavior observable mainly through tests and telemetry. The same
+approach is the inevitable one, because it is what worked when the gap first
+appeared. This document explores what those techniques are: the
+[candidate techniques](#part-ii-candidate-techniques) matched to the historical
+fixes, the [per-technique analysis](#part-iii-per-technique-analysis) of
+understanding, steering, and monitoring, and the [combinations and the overall
+stack](#part-iv-combinations-and-the-overall-stack) that approximate the scope
+the original fixes promised.
 
 ## Management summary
 
