@@ -126,6 +126,18 @@ deliberately excluded.
     neither case was the bottleneck eliminated but addressed, that a similar
     approach is inevitable for AI-generated change, and that this document
     explores what the techniques might be.
+13. **Images and example artifacts.** At the owner's request, photographs were
+    added for the five historical cases from Wikimedia Commons under public-domain
+    or Creative-Commons licenses (credits in each caption; captions corrected to
+    describe what is actually in frame after checking the Commons file
+    descriptions), and a short "Example artifact" block was added to each of the
+    16 technique sections (scenario, ADR, ArchUnit rule, mutation report, property
+    test, Pact contract, review summary, triage rules, commit trailers, journey
+    test, observability queries, flag config, audit finding, cleanup diff, TLA+
+    theorem — all written for this document). No image of the Valley Falls
+    collision itself exists on Commons; an era engraving stands in, stated as such
+    in the caption. The images live in `images/` at the repository root; every
+    caption names its author, license, and Commons origin.
 
 ## Model and inference
 

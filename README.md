@@ -46,6 +46,7 @@ These are the questions this repository answers, in the order they were asked:
 | `docs/se-adoption-research.md` | Adoption research behind the overview table's "Used by (examples)" column: named adopters per technique with primary-source URLs, every URL curl-verified 200 on 2026-12-07; dropped bot-blocked sources listed in Notes. |
 | `docs/figure-plan.md` | Where each figure belongs and why. |
 | `figures/` | D2 sources, rendered SVGs, and the two drawing scripts (source artifacts; SVGs are build outputs). |
+| `images/` | Photographs and diagrams for the five historical cases, with per-image credits: public domain or CC-licensed via Wikimedia Commons; captions state what is actually in frame. |
 | `tooling/build_doc.py` | Markdown → HTML + PDF build (rail TOC, cards, chips, print CSS, weasyprint). |
 | `tooling/publish.sh` | Rebuild, commit, push — the update flow. |
 
