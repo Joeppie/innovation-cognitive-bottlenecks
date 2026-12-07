@@ -74,7 +74,13 @@ deliberately excluded.
 5. **Readability passes.** Internal cross-references converted to named internal
    hyperlinks (verified: zero dead targets; click-tested in headless chromium);
    list-structure bugs fixed (python-markdown folds lists that follow prose
-   without a blank line); bold blocks converted to sub-paragraphs.
+   without a blank line); bold blocks converted to sub-paragraphs. Later, every
+   bare domain, URL and DOI in the sources and prose (97 tokens on 37 lines) was
+   converted to a hyperlink, each target verified reachable by curl the same day;
+   two broken paths were replaced (GitHub Copilot code-review docs moved to
+   /concepts/agents/code-review; gitscm.com → git-scm.com). Bot-blocked targets
+   (IEEE 202, ACM/crates.io/Medium 403 to curl) were kept: the URLs are canonical
+   and resolve in a browser.
 6. **Layout.** Three mockups presented for choice; layout B implemented as a
    parameterized build script (rail TOC from document headings, cards, chips,
    screen/print CSS).
