@@ -1,0 +1,158 @@
+direction: down
+
+# Candidates 8 + 9 — AI review with agent-to-agent loops and
+# risk-based PR triage, one combined pipeline figure.
+
+pr: "PR opens\ne.g. a 1,400-line\nagent-authored diff" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+review: "AI reviewer — first pass\non 100% of PRs\nsemantic summary + risk score\nwhat changed · what it affects · risk" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+agent: "Authoring agent\nresponds to each finding,\npushes updates" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+tri: "Risk triage\nfiles touched · churn · coverage change ·\nagent-authored · business impact" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+dec: "low or\nhigh risk?" {
+  shape: diamond
+  style: {
+    border-radius: 0
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    font-size: 13
+  }
+}
+
+low: "Auto-merge lane\ngreen checks · docs/tests only\nin low-criticality modules" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+high: "Strongest reviewer ·\ntwo human approvals\nauth · payments · migrations" {
+  style: {
+    fill: "#fef2f2"
+    stroke: "#b91c1c"
+    font-color: "#7f1d1d"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+merged: "Merged\nhumans see only the escalation\nsummary and the risk score" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+weekly: "Weekly attention-vs-risk view\n82% of review hours → the 12%\nhigh-risk PRs; misroute rate rising\n→ recalibrate scoring, not decisions" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#64748b"
+    font-color: "#0f172a"
+    border-radius: 8
+    font-size: 12
+  }
+}
+
+pr -> review {
+  style: {
+    stroke: "#374151"
+  }
+}
+review -> agent: "findings + suggested fixes" {
+  style: {
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}
+agent -> review: "iterate until\nreviewers satisfied" {
+  style: {
+    stroke: "#1e40af"
+    stroke-dash: 3
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}
+review -> tri: "risk score" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+tri -> dec {
+  style: {
+    stroke: "#374151"
+  }
+}
+dec -> low: "low" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+dec -> high: "high" {
+  style: {
+    stroke: "#b91c1c"
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+low -> merged {
+  style: {
+    stroke: "#374151"
+  }
+}
+high -> merged {
+  style: {
+    stroke: "#374151"
+  }
+}
+tri -> weekly: "calibration" {
+  style: {
+    stroke: "#64748b"
+    stroke-dash: 3
+    font-color: "#475569"
+    font-size: 12
+  }
+}

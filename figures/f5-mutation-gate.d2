@@ -1,0 +1,148 @@
+direction: down
+
+# Candidate 5 — Mutation testing as an admission gate for AI-written tests.
+
+code: "Code under test\nthe agent claims\nit is tested" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+inject: "Inject N mutants\n>= to > · operator swap ·\nliteral change" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+suite: "Run the test suite\n(Pitest · Stryker · mutmut)" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+counts: "Killed vs survived\ne.g. 36 killed · 6 survived" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+score: "Mutation score on changed code\nshare of mutants killed\ne.g. 86%" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+gate: "score >= threshold?\ne.g. 86% vs the 90% gate" {
+  shape: diamond
+  style: {
+    border-radius: 0
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    font-size: 13
+  }
+}
+
+merge: "PR merges\nengineer sees: 86% of injected\nfaults detected, here are the six gaps" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+blocked: "Merge blocked\nsurvivors attached to the\nauthoring agent as seeds" {
+  style: {
+    fill: "#fef2f2"
+    stroke: "#b91c1c"
+    font-color: "#7f1d1d"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+agent: "Authoring agent adds\nboundary tests\nscore rises (e.g. to 93%)" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+code -> inject {
+  style: {
+    stroke: "#374151"
+  }
+}
+inject -> suite {
+  style: {
+    stroke: "#374151"
+  }
+}
+suite -> counts {
+  style: {
+    stroke: "#374151"
+  }
+}
+counts -> score {
+  style: {
+    stroke: "#374151"
+  }
+}
+score -> gate {
+  style: {
+    stroke: "#374151"
+  }
+}
+gate -> merge: "pass" {
+  style: {
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}
+gate -> blocked: "fail" {
+  style: {
+    stroke: "#b91c1c"
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+blocked -> agent {
+  style: {
+    stroke: "#b91c1c"
+    stroke-dash: 4
+  }
+}
+agent -> suite: "rerun" {
+  style: {
+    stroke: "#1e40af"
+    stroke-dash: 3
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}

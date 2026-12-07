@@ -1,0 +1,181 @@
+direction: down
+
+# Candidate 2 — Spec-driven development: the loop, plus tool side-notes.
+
+const: "Constitution\nfixed principles\nimmutable · applied to every change" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+spec: "Spec edited BEFORE code\nrequirements · design · tasks\nsmall and scoped per change" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+agent: "Coding agent\ngenerates code from the spec" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+check: "Agreement check\nperiodic · code vs spec" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+dec: "code and spec\nagree?" {
+  shape: diamond
+  style: {
+    border-radius: 0
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    font-size: 13
+  }
+}
+
+fail: "Build fails on disagreement\nroutes to the spec owner:\nedit the spec first,\nregenerate tasks" {
+  style: {
+    fill: "#fef2f2"
+    stroke: "#b91c1c"
+    font-color: "#7f1d1d"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+ctx: "Spec feeds agent context\nnext round — this is where\nsteering happens" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+note_spec_kit: "spec-kit\nconstitution · specify ·\nplan · tasks" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#94a3b8"
+    font-color: "#334155"
+    border-radius: 8
+    font-size: 12
+  }
+}
+
+note_kiro: "Kiro\nrequirements (EARS) ·\ndesign · tasks" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#94a3b8"
+    font-color: "#334155"
+    border-radius: 8
+    font-size: 12
+  }
+}
+
+note_tessl: "Tessl\nspec-as-source\nGENERATED FROM SPEC —\nDO NOT EDIT" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#94a3b8"
+    font-color: "#334155"
+    border-radius: 8
+    font-size: 12
+  }
+}
+
+const -> spec: "principles bind\nevery change" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+spec -> agent {
+  style: {
+    stroke: "#374151"
+  }
+}
+agent -> check {
+  style: {
+    stroke: "#374151"
+  }
+}
+check -> dec {
+  style: {
+    stroke: "#374151"
+  }
+}
+dec -> fail: "disagree" {
+  style: {
+    stroke: "#b91c1c"
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+fail -> spec: "spec fixed first" {
+  style: {
+    stroke: "#b91c1c"
+    stroke-dash: 4
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+dec -> ctx: "agree" {
+  style: {
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}
+ctx -> agent: "next round" {
+  style: {
+    stroke: "#1e40af"
+    stroke-dash: 3
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}
+
+note_spec_kit -> const: "names the\nconstitution file" {
+  style: {
+    stroke: "#94a3b8"
+    stroke-dash: 2
+    font-color: "#64748b"
+    font-size: 11
+  }
+}
+note_kiro -> spec: "shapes the spec" {
+  style: {
+    stroke: "#94a3b8"
+    stroke-dash: 2
+    font-color: "#64748b"
+    font-size: 11
+  }
+}
+note_tessl -> agent: "marks generated code" {
+  style: {
+    stroke: "#94a3b8"
+    stroke-dash: 2
+    font-color: "#64748b"
+    font-size: 11
+  }
+}

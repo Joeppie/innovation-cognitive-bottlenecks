@@ -1,0 +1,118 @@
+direction: down
+
+# Candidate 7 — Consumer-driven contract testing: consumer expectations,
+# provider verification, and the build failure that names the consumer.
+
+consumer: "Consumer service\nweb dashboard" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+expect: "Declared expectations\nGET /v1/invoices?status=open → 200\nitems contain invoice_id and total" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+pact: "Pact file\n(versioned · edited through\nthe same review as code)" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#64748b"
+    font-color: "#0f172a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+provider: "Provider pipeline\nreplays the pact file against\nthe real provider" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+pr: "Agent edits the provider\nin a separate PR\nrenames total → amount_cents" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+fail: "Build fails\nconsumer web-dashboard expects\nfield 'total' — names the consumer\nand the interaction" {
+  style: {
+    fill: "#fef2f2"
+    stroke: "#b91c1c"
+    font-color: "#7f1d1d"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+fix: "Restore the field, or propose a\ndeliberate contract change\nboth teams review" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+consumer -> expect {
+  style: {
+    stroke: "#374151"
+  }
+}
+expect -> pact: "recorded as" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+pact -> provider: "replayed in the\nprovider pipeline" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+pr -> provider: "separate PR" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+provider -> fail: "contract broken" {
+  style: {
+    stroke: "#b91c1c"
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+fail -> fix {
+  style: {
+    stroke: "#374151"
+  }
+}
+fail -> expect: "the machine, not the reviewer,\nholds the interface steady" {
+  style: {
+    stroke: "#64748b"
+    stroke-dash: 3
+    font-color: "#475569"
+    font-size: 11
+  }
+}

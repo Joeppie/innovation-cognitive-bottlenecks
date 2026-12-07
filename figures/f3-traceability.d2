@@ -1,0 +1,134 @@
+direction: down
+
+# Candidate 1 — Executable specifications: the traceability chain,
+# the merge gate, and the incident query path.
+
+req: "Requirement ID\nREQ-114\nspecs/requirements/invoice-proration.md" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+scen: "GIVEN-WHEN-THEN scenario\nacceptance criteria citing REQ-114\nGIVEN grace period · WHEN cancel · THEN prorated refund" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+test: "CI test\nthe scenario is executed\non every PR" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+gate: "Traceability gate\nno scenario edit, no merge" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+    bold: true
+  }
+}
+
+merge: "Merge proceeds\nreviewer reads the scenario\ndiff only" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+blocked: "PR blocked\nfailing scenario shown" {
+  style: {
+    fill: "#fef2f2"
+    stroke: "#b91c1c"
+    font-color: "#7f1d1d"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+commit: "Commit message\ncites REQ-114" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+query: "During an incident:\nquery REQ-114 → every linked\nscenario, test and commit" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#64748b"
+    font-color: "#0f172a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+req -> scen: "cites" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+scen -> test: "executed as" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+test -> gate {
+  style: {
+    stroke: "#374151"
+  }
+}
+gate -> merge: "pass" {
+  style: {
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}
+gate -> blocked: "fail" {
+  style: {
+    stroke: "#b91c1c"
+    stroke-dash: 4
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+commit -> req: "cites REQ-114" {
+  style: {
+    stroke: "#64748b"
+    stroke-dash: 3
+    font-color: "#475569"
+    font-size: 12
+  }
+}
+query -> req: "everything linked\nfrom one ID" {
+  style: {
+    stroke: "#64748b"
+    stroke-dash: 3
+    font-color: "#475569"
+    font-size: 12
+  }
+}

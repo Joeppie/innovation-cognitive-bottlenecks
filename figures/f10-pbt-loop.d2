@@ -1,0 +1,116 @@
+direction: down
+
+# Candidate 6 — Property-based testing at boundaries: the loop from
+# stated invariant to concrete bug report.
+
+inv: "Stated invariant\nround-trip: parse(serialize(x)) == x\nidempotence · ordering · totality" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+gen: "Generator\nHypothesis · QuickCheck · fast-check" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+inputs: "Hundreds of random inputs\nseeded — reproducible\ne.g. 100 generated tables per run" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+cx: "Counterexample found\ne.g. embedded newline inside\na quoted cell" {
+  style: {
+    fill: "#fef2f2"
+    stroke: "#b91c1c"
+    font-color: "#7f1d1d"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+shrink: "Shrinking\ndown to the minimal failing case\n(e.g. a two-cell table)" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+report: "Concrete bug report to the\nauthoring agent: the shrunk input\nplus the failing invariant —\nnot a vague review comment" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+pass: "Property holds\nmerge gate passes" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+inv -> gen {
+  style: {
+    stroke: "#374151"
+  }
+}
+gen -> inputs {
+  style: {
+    stroke: "#374151"
+  }
+}
+inputs -> cx: "refuted" {
+  style: {
+    stroke: "#b91c1c"
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+inputs -> pass: "all hold" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+cx -> shrink {
+  style: {
+    stroke: "#b91c1c"
+  }
+}
+shrink -> report {
+  style: {
+    stroke: "#374151"
+  }
+}
+report -> gen: "fixed — rerun\n(gate blocks until the property passes)" {
+  style: {
+    stroke: "#1e40af"
+    stroke-dash: 3
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}

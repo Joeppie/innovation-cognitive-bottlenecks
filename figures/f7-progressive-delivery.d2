@@ -1,0 +1,134 @@
+direction: down
+
+# Candidate 13 — Progressive delivery: flags, shadow, canary, rollback,
+# and targeted chaos probes.
+
+shadow_stage: "Shadow stage\nmirrors 100% of production traffic\nresponses never served to users\ne.g. 0.02% header mismatch found first" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+canary: "Canary\nsmall % of real traffic (e.g. 5%)\nmonitored: error 0.4% vs\n0.1% baseline" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+full: "Full exposure" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+    bold: true
+  }
+}
+
+trigger: "Regression detected\nerror-rate or latency\nabove baseline" {
+  style: {
+    fill: "#fef2f2"
+    stroke: "#b91c1c"
+    font-color: "#7f1d1d"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+rollback: "Automated rollback\nflag flipped off within a minute\nno redeploy needed" {
+  style: {
+    fill: "#fef2f2"
+    stroke: "#b91c1c"
+    font-color: "#7f1d1d"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+flag: "Feature flag\ninstant rollback — the change\nis a runtime switch" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#64748b"
+    font-color: "#0f172a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+chaos: "Periodic chaos probes\ninject faults (timeouts, partial\noutages) on the modules with\nthe highest recent agent churn" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#64748b"
+    font-color: "#0f172a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+feeds: "Wrong assumption found\nfeeds back into the spec\nand conformance rules" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 12
+  }
+}
+
+shadow_stage -> canary: "mismatches fixed" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+canary -> full: "steady metrics" {
+  style: {
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}
+canary -> trigger: "monitoring" {
+  style: {
+    stroke: "#b91c1c"
+    stroke-dash: 4
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+trigger -> rollback {
+  style: {
+    stroke: "#b91c1c"
+  }
+}
+rollback -> flag: "flips" {
+  style: {
+    stroke: "#b91c1c"
+    stroke-dash: 4
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+chaos -> canary: "targets highest-churn\nmodules" {
+  style: {
+    stroke: "#64748b"
+    stroke-dash: 3
+    font-color: "#475569"
+    font-size: 12
+  }
+}
+chaos -> feeds {
+  style: {
+    stroke: "#1e40af"
+    stroke-dash: 3
+  }
+}

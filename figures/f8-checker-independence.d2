@@ -1,0 +1,108 @@
+direction: down
+
+# The checker-independence invariant: calibration against ground truth
+# independent of the producer; the dashed red failure path is
+# self-attestation.
+
+change: "The change" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+producer: "Producer model\nwrites the code, tests\nand reviews" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+checker: "Checker model\nreviewer · auditor · mutation score\n— no stage's pass signal is the\nsole basis for the next stage's trust;\nat least one check per stage runs\nindependently of the model checked" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+truth: "Ground truth independent of the\nproducer: human outcomes · golden\nrepositories with known injected faults ·\nobserved runtime" {
+  style: {
+    fill: "#ffffff"
+    stroke: "#374151"
+    font-color: "#111827"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+calib: "Calibration loop: checker error\nrates measured against truth —\nreviewer FP/FN, auditor benchmarks,\nmutation score" {
+  style: {
+    fill: "#eff6ff"
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    border-radius: 8
+    font-size: 13
+  }
+}
+
+self: "SELF-ATTESTATION\nthe software form of risk management\nbecoming risk justification" {
+  style: {
+    fill: "#fef2f2"
+    stroke: "#b91c1c"
+    font-color: "#7f1d1d"
+    border-radius: 8
+    font-size: 13
+    bold: true
+  }
+}
+
+producer -> change: "produces it" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+change -> checker: "both emit verdicts\non the change" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+truth -> calib: "measured error rates" {
+  style: {
+    stroke: "#374151"
+    font-size: 12
+  }
+}
+calib -> checker: "keeps the checker honest" {
+  style: {
+    stroke: "#1e40af"
+    font-color: "#1e3a8a"
+    font-size: 12
+  }
+}
+producer -> checker: "FAILURE PATH:\ncalibrated only against\nproducer output" {
+  style: {
+    stroke: "#b91c1c"
+    stroke-dash: 5
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}
+checker -> self: "degrades into" {
+  style: {
+    stroke: "#b91c1c"
+    stroke-dash: 5
+    font-color: "#b91c1c"
+    font-size: 12
+  }
+}

@@ -1,0 +1,70 @@
+# Cognitive bottlenecks: five cases where technology outran human verification
+
+A cognitive bottleneck arises when a technological innovation produces results, data, or decisions at a rate, volume, or complexity that people cannot model, understand, or verify as fast as before. The five cases below — from the nineteenth century to the present — each show production capacity solved by the technology moving the binding limit to human comprehension and checking, and the concrete ways each field addressed it. Each section was researched independently.
+
+## 1. Railways and the breakdown of local time, nineteenth century
+
+**The innovation.** By the 1840s British railways were printing timetables that linked many towns on single services, while every town kept its own local solar time set by longitude — in Britain up to about twenty minutes from London. Bristol ran ten minutes behind London, Oxford five, Leeds six. The Great Western Railway was the first to standardise its timetable on Greenwich time, in November 1840; the Railway Clearing House decreed GMT at all member stations on 22 September 1847, and by January 1848 most British companies had followed, a practice that gave the term "railway time" its name.
+
+**The bottleneck.** A timetable crossing a dozen towns carried a dozen different times at once, and no passenger, stationmaster or guard could hold and convert them reliably. A Great Western notice listed London time as about four minutes earlier than Reading, eleven minutes before Bath and Bristol, and fourteen before Bridgwater; station clocks were corrected using conversion tables supplied by the railway company. The checking burden produced real failures: in the Valley Falls collision in New England, August 1853, two trains met head-on because the conductors' watches were set to different times, killing fourteen people. Towns resisted: Nottingham ordered a three-hand town clock in 1846, and Exeter's cathedral clock kept local time until 1852.
+
+**How it was addressed.**
+- Telegraph time signals: from 1852 an electro-magnetic clock at Greenwich sent time signals by telegraph along railway wires, reaching stations across Britain by 1855, replacing manual conversion with one verifiable standard.
+- Institutional coordination: Britain's Railway Clearing House (founded 1842) fixed one time across its member companies; in the United States the General Time Convention's William Frederick Allen proposed five hourly zones, adopted by the railroads at noon on 18 November 1883, replacing some 50 competing railway times.
+- Legal codification: Britain's Statutes (Definition of Time) Act 1880 made Greenwich time the legal time — an 1858 court case had held local mean time official — and the United States followed with federal legislation in 1918.
+
+**Sources.** Derek Howse, *Greenwich Time and the Longitude* (1997); Matthew W. White, "The Economics of Time Zones" (Wharton School, University of Pennsylvania, 2005).
+
+## 2. Numerical weather prediction and the computer age, 1950s–1980s
+
+**The innovation.** In 1950 Jule Charney, Ragnar Fjørtoft and John von Neumann made the first computer weather forecasts on the ENIAC: four 24-hour forecasts of the 500 hPa flow on a 19 × 16 grid, each taking about 24 hours of machine time, so the team could just keep pace with the weather. Operational use followed within years: Sweden began real-time numerical forecasts in late 1954 (Rossby's group), the US Joint Numerical Weather Prediction Unit issued its first on May 6, 1955, and Japan in June 1959. By the mid-1950s the IBM 701 cut a 24-hour forecast to under an hour; through the 1960s and 1970s models grew into six- and seven-layer primitive-equation systems covering a hemisphere, run twice daily out to 84 hours.
+
+**The bottleneck.** The machine had solved the arithmetic; the new limit was human interpretation and checking. Output was numbers on a coarse grid — NMC's operational model in the late 1960s used a 381 km mesh with output every six hours — while the elements forecasters had to deliver (surface wind, probability of precipitation, temperature, cloud cover) were not predicted directly by the models. Early US operational models (1955–58) produced guidance forecasters could not use, and Japan's early IBM 704 output took years to win forecasters' trust. Checking lagged too: the 1950 ENIAC forecasts were verified only subjectively (later reanalysis found persistence beat them in three of four cases), and Sweden's 1955 comparison of numerical against human forecasts sparked a dispute over the scores.
+
+**How it was addressed.**
+- **Model Output Statistics (MOS).** Regression equations linking model output to observed surface weather, developed at the National Weather Service's Techniques Development Laboratory from the late 1960s (defined by Glahn and Lowry, 1972); probability-of-precipicipation guidance replaced subjective NMC products in January 1972. MOS automated the translation of raw gridpoint output into the elements forecasters deliver.
+- **Probabilistic ensembles.** Edward Epstein (1969) and Chuck Leith (1974) proposed running the model many times from perturbed initial states — Leith judged roughly eight members enough — so forecasters get a measure of uncertainty instead of a single number that cannot be checked against one future.
+- **Guidance and verification standards.** Forecasters received explicit instructions for using model output (Sweden, 1955), and objective scores such as the S1 index (Teweles and Wobus, 1954) let machine output be checked against observations and human forecasts continuously.
+
+**Sources.** Platzman, G. W. (1979). "The ENIAC Computations of 1950 — Gateway to Numerical Weather Prediction." Bulletin of the American Meteorological Society, 60(4). — Glahn, H. R., and D. A. Lowry (1972). "The Use of Model Output Statistics (MOS) in Objective Weather Forecasting." Journal of Applied Meteorology, 11, 1203–1211.
+
+## 3. Jet-Age Air Traffic Control, 1950s–1970s
+
+**The innovation.** Military radar became available to civil aviation after World War II. Airport surveillance radars appeared at major airports in the 1950s, and long-range (200-mile) en route radars extended coverage until a continental network was complete in 1965. At the same time, jets replaced propeller airliners. Pan Am's Boeing 707 — not the first commercial jet, but the first widely adopted one — opened American jet service on October 26, 1958, flying New York to Paris roughly 60% faster than a DC-7C with nearly twice the capacity. By the 1960s turbojets cruised at about 575 mph carrying 100–170 passengers, and U.S. airline enplanements grew from about 19 million in 1950 to about 170 million in 1970.
+
+**The bottleneck.** Radar and jets made the sky denser and faster, but controllers still tracked it by hand. Before automation, a controller identified each radar blip by radio and tracked it by physically moving a paper or plastic data strip beside it on the display. Jets shortened the time each aircraft spent in a sector, so the controller had less time to identify, label, and separate it. The 1956 Grand Canyon collision (128 dead) prompted the Federal Aviation Act of 1958, but the December 1960 Staten Island collision showed the new limit: a DC-8 at roughly 530 knots ground speed passed its clearance limit by about 11 miles and struck a Super Constellation, killing all 128 aboard plus 6 on the ground — the world's deadliest air disaster at the time. An FAA task force (Project Beacon, 1961) reported that controllers were already operating at capacity.
+
+**How it was addressed.**
+
+- Federal consolidation and radar buildout: the Federal Aviation Act (signed August 23, 1958) created the FAA, unified control of U.S. airspace, and drove construction of the national radar network, completed in 1965.
+- Transponders: secondary radar in which aircraft automatically report identity and altitude on the controller's scope. FAA development began in 1958 and the system was adopted around 1961, replacing radio-based identification.
+- Computerized displays: the Automated Radar Terminal System (ARTS) replaced hand-moved strips. ARTS I entered service in Atlanta in 1966; ARTS III (Univac, contracted February 1969, first delivery December 1970) showed flight data as text on the screen. Together with separation standards reduced to 3–5 miles, controllers could serve more aircraft per sector.
+
+**Sources.** FAA, "FAA: A Historical Perspective, 1903–2008" (chapter 2). U.S. DOT, "ARTS III Review," report DOT #092650 (1973).
+
+## 4. Quantitative Risk Models Before the 2008 Crisis
+
+**The innovation.** From the late 1980s, banks began converting portfolio risk into a single daily number. J.P. Morgan, answering chairman Dennis Weatherstone's 1989 demand for a daily risk report (the "4:15 Report"), built a firm-wide Value-at-Risk (VaR) system led by Till Guldimann. In October 1994 J.P. Morgan published the RiskMetrics technical document and released daily volatility and correlation data for roughly 20 markets free of charge; VaR became the industry standard. The Basel Committee's 1996 Market Risk Amendment let banks compute market-risk capital from their own internal VaR models (99% confidence, 10-day horizon). In 2000, David Li's Gaussian copula became the standard method for pricing default correlation in collateralized debt obligations (CDOs).
+
+**The bottleneck.** Model output grew faster than anyone could check it. Notional amounts of OTC derivatives outstanding grew about 20% a year on average from 1995 to 2007, reaching $516 trillion by mid-2007 (BIS survey). Global CDO issuance rose from $157 billion in 2004 to $552 billion in 2006 (SIFMA). Every tranche's price and rating came from a model calibrated on calm-period data, and no analyst could independently reproduce the valuation chain. The Financial Crisis Inquiry Commission found that institutions and rating agencies "embraced mathematical models as reliable predictors of risks, replacing judgment in too many instances. Too often, risk management became risk justification." Moody's rated nearly 45,000 mortgage-related securities triple-A between 2000 and 2007; 83% of those rated triple-A in 2006 were later downgraded. Moody's built no subprime-specific model until fall 2006, after it had already rated nearly 19,000 subprime securities.
+
+**How it was addressed.**
+- The Basel Committee's July 2009 market-risk revisions added a stressed VaR, calibrated to a 12-month period of significant financial stress, plus an incremental risk charge. Basel III (December 2010) added a simple, non-risk-based leverage ratio as a backstop explicitly intended as protection against model risk and measurement error.
+- The Federal Reserve's Supervisory Capital Assessment Program (February–May 2009) stress-tested the 19 largest U.S. bank holding companies under one common adverse scenario, identifying a $185 billion capital shortfall that fell to $75 billion after capital raising.
+- Federal Reserve and OCC guidance SR 11-7 (April 2011) required a complete inventory of every model, independent validation, and "effective challenge" of models by objective, informed parties.
+
+**Sources.** Philippe Jorion, *Value at Risk: The New Benchmark for Managing Financial Risk* (McGraw-Hill, 3rd ed., 2007). Financial Crisis Inquiry Commission, *The Financial Crisis Inquiry Report* (2011).
+
+## 5. Deep learning's black-box outputs (2012–present)
+
+**The innovation.** Between 2012 and 2020, deep neural networks trained on GPUs displaced hand-engineered features in image and text recognition. AlexNet (Alex Krizhevsky, Ilya Sutskever, Geoffrey Hinton, September 2012) won the ImageNet competition with a 15.3% top-5 error rate, more than 10 points better than the runner-up, using 60 million parameters. ResNet (He et al., 2015) reached 3.57%, and GPT-3 (Brown et al., May 2020) scaled to 175 billion parameters — ten times the largest previous non-sparse model.
+
+**The bottleneck.** The technology solved the production problems — recognition accuracy, fluent text generation — but the models' internal logic outgrew humans' ability to trace it. Szegedy et al. (2013) showed that networks learn "uninterpretable solutions": imperceptible pixel perturbations flip predictions, and individual neurons carry no distinct meaning. Scale compounded this: parameter count grew roughly 3,000-fold from AlexNet to GPT-3, whose news articles human evaluators had difficulty distinguishing from human-written ones. In March 2016, AlphaGo's move 37 against Lee Sedol — a move professionals called "creative" and "unique" that most humans would not have considered — showed decisions no one could predict in advance; a DeepMind developer said the system's moves were "an emergent phenomenon from the training… out of our hands." With no way to inspect why a given output occurred, checking shifted to behavioral testing.
+
+**How it was addressed.**
+
+- Post-hoc explanation tools: LIME (Ribeiro, Singh, Guestrin, 2016) fits an interpretable local model around each prediction; SHAP (Lundberg & Lee, 2017) assigns each feature an importance value. Both approximate explanations of individual outputs without exposing the whole network.
+- Mechanistic interpretability: in the early 2020s, researchers at OpenAI and Anthropic began reverse-engineering the internal algorithms of trained transformers; Olsson et al. (2022) identified "induction heads" whose appearance coincides with a sharp jump in in-context learning ability.
+- Documentation standards: Model Cards (Mitchell et al., 2018, presented at FAT* 2019) recommend structured documentation of a model's performance across groups and intended uses — accepting that full traceability is impossible and making checkable claims instead.
+
+**Sources.** Szegedy et al., "Intriguing properties of neural networks" (arXiv, 2013); Ribeiro et al., "'Why Should I Trust You?': Explaining the Predictions of Any Classifier" (KDD 2016).

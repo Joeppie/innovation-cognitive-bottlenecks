@@ -1,0 +1,114 @@
+direction: down
+
+# The overall stack (Part IV §6): five pipeline stages left to right,
+# candidate numbers listed in each stage label; ★ = minimal viable five
+# (2, 4, 8, 9, 13). Failure evidence from every stage feeds back into
+# intake (dashed). The number-to-name legend lives in the figcaption.
+
+intake: "1 · Specification & change intake\n2★  3  1  16  10" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#334155"
+    font-color: "#0f172a"
+    font-size: 13
+    border-radius: 10
+  }
+}
+
+pre: "2 · Pre-merge checking\n4★  6  5  7  11  12  14  16" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#334155"
+    font-color: "#0f172a"
+    font-size: 13
+    border-radius: 10
+  }
+}
+
+review: "3 · Merge & review\n8★  9★  1  10" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#334155"
+    font-color: "#0f172a"
+    font-size: 13
+    border-radius: 10
+  }
+}
+
+deploy: "4 · Deployment\n13★" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#334155"
+    font-color: "#0f172a"
+    font-size: 13
+    border-radius: 10
+  }
+}
+
+runtime: "5 · Runtime & drift\n13  15  14  11" {
+  style: {
+    fill: "#f8fafc"
+    stroke: "#334155"
+    font-color: "#0f172a"
+    font-size: 13
+    border-radius: 10
+  }
+}
+
+intake -> pre {
+  style: {
+    stroke: "#374151"
+    stroke-width: 2
+  }
+}
+pre -> review {
+  style: {
+    stroke: "#374151"
+    stroke-width: 2
+  }
+}
+review -> deploy {
+  style: {
+    stroke: "#374151"
+    stroke-width: 2
+  }
+}
+deploy -> runtime {
+  style: {
+    stroke: "#374151"
+    stroke-width: 2
+  }
+}
+
+pre -> intake: "failures → specs\n& rules (2, 4)" {
+  style: {
+    stroke: "#64748b"
+    stroke-dash: 4
+    font-color: "#475569"
+    font-size: 10
+  }
+}
+review -> intake: "→ reviewer config (8)\ntriage scores (9)" {
+  style: {
+    stroke: "#64748b"
+    stroke-dash: 4
+    font-color: "#475569"
+    font-size: 10
+  }
+}
+deploy -> intake: "rollback evidence" {
+  style: {
+    stroke: "#64748b"
+    stroke-dash: 4
+    font-color: "#475569"
+    font-size: 10
+  }
+}
+runtime -> intake: "findings → spec, rules,\nthreat model (14), triage (9)" {
+  style: {
+    stroke: "#64748b"
+    stroke-dash: 4
+    font-color: "#475569"
+    font-size: 10
+  }
+}
