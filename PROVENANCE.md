@@ -104,7 +104,9 @@ deliberately excluded.
 10. **Questions and method section.** At the owner's request, a "How this
     document was made" section was added high in the document (right after the
     management summary): what the document explores, the owner's research
-    questions quoted verbatim, the phase-by-phase approach including the
+    question quoted verbatim (the first, superseded prompt stays recorded in the
+    list above but was removed from the published section at the owner's
+    request), the phase-by-phase approach including the
     discarded contaminated first run, and an explicit scope-and-limits note
     separating sourced claims from extrapolation. The owner asked for this under
     a plain name: "methodology" or whatever makes best sense, "because thats a

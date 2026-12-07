@@ -29,13 +29,7 @@ promised.
 
 ### The questions
 
-The questions this document answers, as asked:
-
-> Give me 5 examples of situations where technological innovation created a
-> cognitive bottleneck where it was difficult for people to model/understand and
-> verify the results being produced at a higher rate than previously, and 2-3 ways
-> for each in which this was addressed; list the 5 examples, but don't fully
-> elaborate, let a sub-agent handle that.
+The question this document answers, as asked:
 
 > Okay, now, using this document as input; the problem software engineers have is
 > that they are just "checking" and unable to properly take into account reviews,
