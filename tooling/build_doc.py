@@ -21,6 +21,11 @@ ARGS = ap.parse_args()
 text = open(ARGS.src, encoding="utf-8").read()
 body = markdown.markdown(text, extensions=["tables", "fenced_code", "attr_list", "toc"])
 
+# tables get a horizontal scroll wrapper so narrow screens do not overflow
+body = body.replace("<table>", '<div class="table-scroll"><table>').replace(
+    "</table>", "</table></div>"
+)
+
 # numbered chip inside candidate/analysis/combination headings
 body = re.sub(
     r'(<h3 id="[^"]+"[^>]*>)\s*(\d+)\.\s+', r'\1<span class="chip">\2</span> ', body
@@ -96,6 +101,8 @@ th { background:#eef1f4; }
   .card { border:1px solid #d8dee4; border-radius:8px; padding:1rem 1.2rem; margin:1.2rem 0; background:#fbfcfd; }
   .chip { display:inline-block; min-width:1.6em; text-align:center; background:#102a43; color:#fff;
           border-radius:999px; font-size:.75em; padding:.15em .55em; margin-right:.5em; }
+  .table-scroll { overflow-x:auto; }
+  .table-scroll table { min-width:40rem; }
 }
 @media screen and (max-width: 760px) {
   .layout { display:block; }

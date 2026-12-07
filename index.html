@@ -41,6 +41,8 @@ th { background:#eef1f4; }
   .card { border:1px solid #d8dee4; border-radius:8px; padding:1rem 1.2rem; margin:1.2rem 0; background:#fbfcfd; }
   .chip { display:inline-block; min-width:1.6em; text-align:center; background:#102a43; color:#fff;
           border-radius:999px; font-size:.75em; padding:.15em .55em; margin-right:.5em; }
+  .table-scroll { overflow-x:auto; }
+  .table-scroll table { min-width:40rem; }
 }
 @media screen and (max-width: 760px) {
   .layout { display:block; }
@@ -274,7 +276,7 @@ h3 { bookmark-level:2; }
 <p>Quick overview before the detail: what each technique is, how easy it is to
 implement, and what it catches or prevents. The technique name links to its full
 section.</p>
-<table>
+<div class="table-scroll"><table>
 <thead>
 <tr>
 <th>Technique</th>
@@ -381,7 +383,7 @@ section.</p>
 <td>Design-level counterexamples are found before implementation exists.</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Ease scale: high = easiest to adopt, low = hardest, rated for a team already using
 AI coding agents (setup effort plus process change). Usage figures cited in the
 sections below were collected 2026-12-07 from GitHub (gh api), the npm registry,
